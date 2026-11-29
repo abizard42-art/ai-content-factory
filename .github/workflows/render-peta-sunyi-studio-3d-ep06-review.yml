@@ -1,0 +1,86 @@
+name: Peta Sunyi Studio 3D EP06 long-form review render
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_generation:
+        description: "Set true only after all 9 visuals are ready and TTS/render are explicitly approved."
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: peta-sunyi-studio-3d-ep06-review
+  cancel-in-progress: false
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.check.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: check
+        name: Check EP06 config and mapped visuals (no TTS or render)
+        env:
+          CONFIRM_GENERATION: ${{ inputs.confirm_generation }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          config = json.loads(Path("episodes/peta-sunyi/taman-festival-studio-3d-ep06.json").read_text(encoding="utf-8"))
+          manifest = json.loads(Path("episodes/peta-sunyi/taman-festival-ep06/assets/asset-manifest.json").read_text(encoding="utf-8"))
+          scenes, assets = config.get("scenes", []), manifest.get("assets", [])
+          assert config.get("episode_id") == "taman-festival-studio-3d-ep06"
+          assert config.get("format", {}).get("aspect_ratio") == "16:9"
+          assert len(scenes) == 9 and len(assets) == 9
+          assert [s.get("scene") for s in scenes] == list(range(1, 10))
+          assert [a.get("scene") for a in assets] == list(range(1, 10))
+          missing = []
+          for scene in scenes:
+              path = Path(scene.get("asset_file", ""))
+              if not path.is_file() or path.stat().st_size == 0:
+                  missing.append((scene["scene"], str(path)))
+          print(f"EP06_VISUALS_PRESENT={len(scenes)-len(missing)}/{len(scenes)}")
+          for number, path in missing: print(f"VISUAL_MISSING scene={number}: {path}")
+          approved = os.environ.get("CONFIRM_GENERATION", "false").lower() == "true"
+          if approved and missing:
+              raise SystemExit("BLOCKED: all 9 visuals must exist before TTS/render.")
+          ready = approved and not missing
+          print(f"PREFLIGHT_ONLY={str(not ready).lower()}")
+          if not ready: print("NO_TTS=true; NO_RENDER=true; NO_UPLOAD=true; NO_PUBLISH=true")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write("ready=" + str(ready).lower() + "\n")
+          PY
+
+  render:
+    needs: preflight
+    if: needs.preflight.outputs.ready == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install CPU rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install --upgrade pip
+          python -m pip install pillow edge-tts
+      - name: Validate renderer syntax and subtitle regression tests
+        run: |
+          python -m py_compile scripts/peta-sunyi/render_long_horror.py
+          python -m unittest discover -s tests -p 'test_peta_sunyi_subtitles.py'
+      - name: Render 16:9 EP06 review video
+        env:
+          EPISODE_CONFIG: episodes/peta-sunyi/taman-festival-studio-3d-ep06.json
+        run: python scripts/peta-sunyi/render_long_horror.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: peta-sunyi-studio-3d-ep06-long-review
+          path: output/taman-festival-studio-3d-ep06-long-review.mp4
+          if-no-files-found: error
+          retention-days: 7
