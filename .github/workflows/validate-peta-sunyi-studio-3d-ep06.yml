@@ -1,0 +1,64 @@
+name: Validate Peta Sunyi Studio 3D EP06 setup
+
+on:
+  push:
+    paths:
+      - "episodes/peta-sunyi/taman-festival-studio-3d-ep06.json"
+      - "episodes/peta-sunyi/taman-festival-ep06/assets/asset-manifest.json"
+      - "episodes/peta-sunyi/taman-festival-ep06/assets/*.png"
+      - ".github/workflows/validate-peta-sunyi-studio-3d-ep06.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-ep06:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate EP06 script, manifest, and available assets (no rendering)
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          config_path = Path("episodes/peta-sunyi/taman-festival-studio-3d-ep06.json")
+          manifest_path = Path("episodes/peta-sunyi/taman-festival-ep06/assets/asset-manifest.json")
+          config = json.loads(config_path.read_text(encoding="utf-8"))
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+
+          assert config["episode_id"] == "taman-festival-studio-3d-ep06"
+          assert config["format"]["aspect_ratio"] == "16:9"
+          scenes = config.get("scenes", [])
+          assets = manifest.get("assets", [])
+          assert len(scenes) == 9, f"Expected 9 scenes, got {len(scenes)}"
+          assert len(assets) == 9, f"Expected 9 manifest entries, got {len(assets)}"
+          assert [s["scene"] for s in scenes] == list(range(1, 10))
+          assert [a["scene"] for a in assets] == list(range(1, 10))
+          assert all(s.get("text", "").strip() for s in scenes)
+          assert all(s.get("title", "").strip() for s in scenes)
+          allowed = {"natural", "paced", "suspense", "reflective", "urgent"}
+          assert all(s.get("delivery", "natural") in allowed for s in scenes)
+
+          available = [a for a in assets if a["status"] == "available"]
+          planned = [a for a in assets if a["status"] == "planned"]
+          assert len(available) == 2, f"Expected 2 existing assets, got {len(available)}"
+          assert len(planned) == 7, f"Expected 7 planned assets, got {len(planned)}"
+          for asset in available:
+              path = Path(asset["file"])
+              assert path.is_file() and path.stat().st_size > 0, f"Missing/empty asset: {path}"
+          for asset in planned:
+              assert asset.get("prompt", "").strip(), f"Missing prompt for scene {asset['scene']}"
+
+          notes = " ".join(config.get("editorial_notes", []))
+          assert "kuburan massal" in notes.lower()
+          assert "rekonstruksi" in notes.lower()
+          print("EP06_SCRIPT_OK=9 scenes")
+          print("EP06_ASSETS_OK=2 available; 7 planned")
+          print("EP06_PREFLIGHT_ONLY=true")
+          print("NO_IMAGE_GENERATION=true; NO_TTS=true; NO_RENDER=true; NO_PUBLISH=true")
+          PY
