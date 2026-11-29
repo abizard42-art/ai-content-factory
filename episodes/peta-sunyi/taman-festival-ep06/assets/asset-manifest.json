@@ -1,0 +1,70 @@
+{
+  "episode_id": "taman-festival-studio-3d-ep06",
+  "format": "16:9",
+  "policy": "No image generation in this setup phase. Existing files are reused only where explicitly mapped. Planned assets require later user-approved generation or upload.",
+  "assets": [
+    {
+      "scene": 1,
+      "id": "01",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-01-studio-3d.png",
+      "status": "available",
+      "purpose": "Opening establishing shot of abandoned Studio 3D; atmospheric reconstruction."
+    },
+    {
+      "scene": 2,
+      "id": "02",
+      "file": null,
+      "status": "planned",
+      "prompt": "Wide 16:9 rough graphite and charcoal illustration of an understated map transition locating Padang Galak and Taman Festival Bali, no fabricated street details, restrained labels added in post, eerie but factual map graphic."
+    },
+    {
+      "scene": 3,
+      "id": "03",
+      "file": null,
+      "status": "planned",
+      "prompt": "Wide 16:9 interior of abandoned Studio 3D theater, camera low near stage edge looking toward dark underside, flashlight beam grazing dust and structural supports, no visible ghost or human figure, rough graphite pencil storyboard, charcoal cross-hatching, paper grain."
+    },
+    {
+      "scene": 4,
+      "id": "04",
+      "file": null,
+      "status": "planned",
+      "prompt": "Respectful historical atmospheric reconstruction of a 1974 passenger aircraft in distant silhouette above Bali coastline under overcast sky, no crash impact, no victims, no graphic imagery, rough graphite and charcoal, 16:9."
+    },
+    {
+      "scene": 5,
+      "id": "05",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-04-pohon-besar.png",
+      "status": "available",
+      "purpose": "Large tree and overgrown path; reuse only as atmospheric reconstruction, not proof of an apparition."
+    },
+    {
+      "scene": 6,
+      "id": "06",
+      "file": null,
+      "status": "planned",
+      "prompt": "Wide 16:9 abandoned former production room with aged wall mural of a woman's face, show mural as static painted artwork, empty room, no apparition, no possession depiction, rough graphite charcoal storyboard, respectful non-sensational framing."
+    },
+    {
+      "scene": 7,
+      "id": "07",
+      "file": null,
+      "status": "planned",
+      "prompt": "Wide 16:9 dark overgrown former crocodile attraction area at night, one distant ambiguous white light above foliage, do not depict a leak or supernatural entity, rough graphite charcoal illustration, restrained moonlight."
+    },
+    {
+      "scene": 8,
+      "id": "08",
+      "file": null,
+      "status": "planned",
+      "prompt": "Wide 16:9 narrow path through tall tropical grass at 3 AM, distant empty darkness, grass subtly moving in night breeze, no visible woman or ghost, cinematic negative space, rough graphite and charcoal."
+    },
+    {
+      "scene": 9,
+      "id": "09",
+      "file": null,
+      "status": "planned",
+      "prompt": "Wide 16:9 return to the abandoned Studio 3D stage, flashlight aimed toward black space beneath the stage, unresolved empty darkness, no visible figure, rough graphite charcoal storyboard, high contrast."
+    }
+  ]
+}
