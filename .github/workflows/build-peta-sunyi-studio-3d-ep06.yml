@@ -1,0 +1,103 @@
+name: Peta Sunyi EP06 Studio 3D — Plan Only / Review Render
+
+on:
+  workflow_dispatch:
+    inputs:
+      plan_only:
+        description: "Plan Only: validate config/assets without TTS or rendering"
+        required: true
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: peta-sunyi-studio-3d-ep06
+  cancel-in-progress: false
+
+jobs:
+  validate-and-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validate EP06 config and source assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          cfg = json.loads(Path("episodes/peta-sunyi/taman-festival-studio-3d-ep06.json").read_text(encoding="utf-8"))
+          base = Path("episodes/peta-sunyi/taman-festival-ep06/assets")
+          assert cfg["episode_id"] == "taman-festival-studio-3d-ep06"
+          assert cfg["format"] == "long_form_16_9"
+          assert len(cfg["scenes"]) == 9
+          assert [s["scene"] for s in cfg["scenes"]] == list(range(1, 10))
+          assert all(s.get("text") and s.get("title") and s.get("shot") for s in cfg["scenes"])
+          assert set(cfg["asset_map"]) == {f"{i:02d}" for i in range(1, 10)}
+          missing = sorted({name for name in cfg["asset_map"].values() if not (base / name).is_file()})
+          assert not missing, f"Missing EP06 visual assets: {missing}"
+          assert len(set(cfg["asset_map"].values())) == 2
+          print("EP06_CONFIG_OK=9 scenes")
+          print("EP06_SOURCE_ASSETS_OK=2 PNG files")
+          print("EP06_ASSET_REUSE_MAP=" + json.dumps(cfg["asset_map"], ensure_ascii=False))
+          print("REVIEW_REQUIRED=true; PUBLISH=false")
+          PY
+
+      - name: Stop after preflight when Plan Only is selected
+        if: ${{ inputs.plan_only }}
+        run: |
+          echo "PLAN_ONLY=true"
+          echo "No TTS, rendering, GPU generation, upload, or publishing was performed."
+
+      - name: Prepare mapped JPG stills for the existing 16:9 renderer
+        if: ${{ !inputs.plan_only }}
+        run: |
+          set -euo pipefail
+          python -m pip install --quiet pillow
+          mkdir -p work/assets
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          cfg = json.loads(Path("episodes/peta-sunyi/taman-festival-studio-3d-ep06.json").read_text(encoding="utf-8"))
+          source_dir = Path("episodes/peta-sunyi/taman-festival-ep06/assets")
+          target_dir = Path("work/assets")
+          for shot, filename in cfg["asset_map"].items():
+              with Image.open(source_dir / filename) as im:
+                  im.convert("RGB").save(target_dir / f"peta-sunyi-{shot}.jpg", quality=95)
+          print("EP06_MAPPED_STILLS_READY=9; source_images=2; reuse=true")
+          PY
+
+      - name: Install CPU rendering dependencies
+        if: ${{ !inputs.plan_only }}
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install --quiet pillow edge-tts
+
+      - name: Render EP06 review file only
+        if: ${{ !inputs.plan_only }}
+        env:
+          EPISODE_CONFIG: episodes/peta-sunyi/taman-festival-studio-3d-ep06.json
+        run: |
+          set -euo pipefail
+          python -m py_compile scripts/peta-sunyi/render_long_horror.py
+          python scripts/peta-sunyi/render_long_horror.py
+          test -s output/taman-festival-studio-3d-ep06-long-review.mp4
+          echo "REVIEW_RENDER_OK=true"
+          echo "NO_UPLOAD=true; NO_PUBLISH=true"
+
+      - name: Upload review artifact
+        if: ${{ !inputs.plan_only }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: peta-sunyi-studio-3d-ep06-review
+          path: output/taman-festival-studio-3d-ep06-long-review.mp4
+          if-no-files-found: error
+          retention-days: 7
