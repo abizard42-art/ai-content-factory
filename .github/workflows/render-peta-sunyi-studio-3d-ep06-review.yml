@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       confirm_generation:
-        description: "Set true only after all 9 visuals are ready and TTS/render are explicitly approved."
+        description: "Set true only when both reference images are ready and TTS/render are explicitly approved."
         required: true
         type: boolean
         default: false
@@ -46,8 +46,10 @@ jobs:
           checked_refs = set()
           for scene in scenes:
               path = Path(scene.get("asset_file", ""))
-              if not path.is_file() or path.stat().st_size == 0:
-                  missing.append((scene["scene"], str(path)))
+              if str(path) not in checked_refs:
+                  checked_refs.add(str(path))
+                  if not path.is_file() or path.stat().st_size == 0:
+                      missing.append((scene["scene"], str(path)))
           print(f"EP06_SCENES_MAPPED={len(scenes)}/{len(scenes)}; UNIQUE_REFERENCE_ASSETS={len(checked_refs)-len(missing)}/2")
           for number, path in missing: print(f"VISUAL_MISSING scene={number}: {path}")
           approved = os.environ.get("CONFIRM_GENERATION", "false").lower() == "true"
