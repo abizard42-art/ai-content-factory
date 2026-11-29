@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: check
-        name: Check EP06 config and mapped visuals (no TTS or render)
+        name: Check EP06 config and the two approved visual references
         env:
           CONFIRM_GENERATION: ${{ inputs.confirm_generation }}
         run: |
@@ -38,18 +38,21 @@ jobs:
           assert config.get("episode_id") == "taman-festival-studio-3d-ep06"
           assert config.get("format", {}).get("aspect_ratio") == "16:9"
           assert len(scenes) == 9 and len(assets) == 9
+          approved_refs = {"episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-01-studio-3d.png", "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-04-pohon-besar.png"}
+          assert all(scene.get("asset_file") in approved_refs for scene in scenes), "Scene must reuse one of the two approved references"
           assert [s.get("scene") for s in scenes] == list(range(1, 10))
           assert [a.get("scene") for a in assets] == list(range(1, 10))
           missing = []
+          checked_refs = set()
           for scene in scenes:
               path = Path(scene.get("asset_file", ""))
               if not path.is_file() or path.stat().st_size == 0:
                   missing.append((scene["scene"], str(path)))
-          print(f"EP06_VISUALS_PRESENT={len(scenes)-len(missing)}/{len(scenes)}")
+          print(f"EP06_SCENES_MAPPED={len(scenes)}/{len(scenes)}; UNIQUE_REFERENCE_ASSETS={len(checked_refs)-len(missing)}/2")
           for number, path in missing: print(f"VISUAL_MISSING scene={number}: {path}")
           approved = os.environ.get("CONFIRM_GENERATION", "false").lower() == "true"
           if approved and missing:
-              raise SystemExit("BLOCKED: all 9 visuals must exist before TTS/render.")
+              raise SystemExit("BLOCKED: both approved reference images must exist before TTS/render.")
           ready = approved and not missing
           print(f"PREFLIGHT_ONLY={str(not ready).lower()}")
           if not ready: print("NO_TTS=true; NO_RENDER=true; NO_UPLOAD=true; NO_PUBLISH=true")
