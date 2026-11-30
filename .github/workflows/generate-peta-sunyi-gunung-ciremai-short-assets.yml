@@ -30,7 +30,7 @@ jobs:
             id="$(printf '%s' "$asset" | jq -r '.id')"
             prompt="$(printf '%s' "$asset" | jq -r '.prompt')"
             echo "GENERATING=gunung-ciremai-part01/$id"
-            request="$(jq -n --arg prompt "$prompt" '{prompt:$prompt,steps:4,width:768,height:1360}')"
+            request="$(jq -n --arg prompt "$prompt" '{prompt:$prompt,steps:4}')"
             response="output/peta-sunyi/response-$id.json"
             status="$(curl --silent --show-error --output "$response" --write-out "%{http_code}" \
               "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell" \
