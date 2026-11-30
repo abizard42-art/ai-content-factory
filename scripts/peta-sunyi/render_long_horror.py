@@ -252,6 +252,16 @@ def main():
     eid=cfg["episode_id"]
     voices=cfg.get("speaker_voices",{})
     style=cfg.get("visual_style","rough_pencil")
+
+    # Check every mapped visual before the first TTS request.
+    for scene in cfg.get("scenes", []):
+        mapped = scene.get("asset_file")
+        src = pathlib.Path(mapped) if mapped else ASSETS / ("peta-sunyi-" + str(scene["shot"]) + ".jpg")
+        if mapped and not src.is_absolute():
+            src = pathlib.Path.cwd() / src
+        if not src.is_file() or src.stat().st_size == 0:
+            raise FileNotFoundError(f"Aset visual belum siap (preflight sebelum TTS): {src}")
+
     clips=[]
     for i,scene in enumerate(cfg["scenes"],1):
         speaker=scene.get("speaker","NARATOR")
@@ -270,8 +280,10 @@ def main():
         )
         length=duration(audio)+0.45
         print(f"TTS_DIRECTION={speaker}; delivery={delivery}; rate={rate}; pitch={scene.get('tts_pitch', '+0Hz')}")
-        src=ASSETS/f"peta-sunyi-{scene['shot']}.jpg"
-        if not src.exists(): raise FileNotFoundError(f"Aset visual tidak ditemukan: {src}")
+        mapped = scene.get("asset_file")
+        src = pathlib.Path(mapped) if mapped else ASSETS / ("peta-sunyi-" + str(scene["shot"]) + ".jpg")
+        if mapped and not src.is_absolute():
+            src = pathlib.Path.cwd() / src
         if style=="rough_pencil":
             styled=OUT/f"long-{i:02d}-pencil.jpg"; pencil(src,styled); src=styled
         ass=subtitles(vtt,OUT/f"long-{i:02d}.ass",speaker,scene["text"],duration(audio))

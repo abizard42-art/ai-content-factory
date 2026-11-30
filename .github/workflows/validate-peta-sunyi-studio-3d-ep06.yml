@@ -1,0 +1,66 @@
+name: Validate Peta Sunyi Studio 3D EP06 setup
+
+on:
+  push:
+    paths:
+      - "episodes/peta-sunyi/taman-festival-studio-3d-ep06.json"
+      - "episodes/peta-sunyi/taman-festival-ep06/assets/asset-manifest.json"
+      - "episodes/peta-sunyi/taman-festival-ep06/assets/*.png"
+      - ".github/workflows/validate-peta-sunyi-studio-3d-ep06.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-ep06:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate EP06 script and two approved reference assets (no rendering)
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          config_path = Path("episodes/peta-sunyi/taman-festival-studio-3d-ep06.json")
+          manifest_path = Path("episodes/peta-sunyi/taman-festival-ep06/assets/asset-manifest.json")
+          config = json.loads(config_path.read_text(encoding="utf-8"))
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+
+          assert config["episode_id"] == "taman-festival-studio-3d-ep06"
+          assert config["format"]["aspect_ratio"] == "16:9"
+          scenes = config.get("scenes", [])
+          assets = manifest.get("assets", [])
+          assert len(scenes) == 9, f"Expected 9 scenes, got {len(scenes)}"
+          assert len(assets) == 9, f"Expected 9 manifest entries, got {len(assets)}"
+          assert [s["scene"] for s in scenes] == list(range(1, 10))
+          assert [a["scene"] for a in assets] == list(range(1, 10))
+          assert all(s.get("text", "").strip() for s in scenes)
+          assert all(s.get("title", "").strip() for s in scenes)
+          allowed = {"natural", "paced", "suspense", "reflective", "urgent"}
+          assert all(s.get("delivery", "natural") in allowed for s in scenes)
+
+          approved_refs = {
+              "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-01-studio-3d.png",
+              "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-04-pohon-besar.png",
+          }
+          assert all(s.get("asset_file") in approved_refs for s in scenes)
+          assert all(s.get("visual_status") == "reference_reuse_not_scene_specific_evidence" for s in scenes)
+          assert {a.get("file") for a in assets} == approved_refs
+          assert all(a.get("status") in {"available_reference", "reference_reuse"} for a in assets)
+          for asset_path in approved_refs:
+              path = Path(asset_path)
+              assert path.is_file() and path.stat().st_size > 0, f"Missing/empty reference asset: {path}"
+
+          notes = " ".join(config.get("editorial_notes", []))
+          assert "kuburan massal" in notes.lower()
+          assert "rekonstruksi" in notes.lower()
+          print("EP06_SCRIPT_OK=9 scenes")
+          print("EP06_REFERENCES_OK=2 approved images reused across 9 scenes")
+          print("EP06_PREFLIGHT_ONLY=true")
+          print("REFERENCE_REUSE_ONLY=true; NO_IMAGE_GENERATION=true; NO_TTS=true; NO_RENDER=true; NO_PUBLISH=true")
+          PY

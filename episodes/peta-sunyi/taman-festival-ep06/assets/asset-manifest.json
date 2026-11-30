@@ -1,0 +1,70 @@
+{
+  "episode_id": "taman-festival-studio-3d-ep06",
+  "format": "16:9",
+  "policy": "Only two approved visual references are stored. All nine scenes reuse one of these references with distinct scene framing, pacing, and editorial overlays in the renderer. This does not synthesize new scene-specific imagery; visuals remain atmospheric reference reuses, not documentary evidence.",
+  "assets": [
+    {
+      "scene": 1,
+      "id": "01",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-01-studio-3d.png",
+      "status": "available_reference",
+      "purpose": "Reuse approved reference image as an atmospheric background; do not imply it depicts the specific reported event."
+    },
+    {
+      "scene": 2,
+      "id": "02",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-01-studio-3d.png",
+      "status": "reference_reuse",
+      "purpose": "Reuse approved reference image as an atmospheric background; do not imply it depicts the specific reported event."
+    },
+    {
+      "scene": 3,
+      "id": "03",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-01-studio-3d.png",
+      "status": "reference_reuse",
+      "purpose": "Reuse approved reference image as an atmospheric background; do not imply it depicts the specific reported event."
+    },
+    {
+      "scene": 4,
+      "id": "04",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-01-studio-3d.png",
+      "status": "reference_reuse",
+      "purpose": "Reuse approved reference image as an atmospheric background; do not imply it depicts the specific reported event."
+    },
+    {
+      "scene": 5,
+      "id": "05",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-04-pohon-besar.png",
+      "status": "available_reference",
+      "purpose": "Reuse approved reference image as an atmospheric background; do not imply it depicts the specific reported event."
+    },
+    {
+      "scene": 6,
+      "id": "06",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-01-studio-3d.png",
+      "status": "reference_reuse",
+      "purpose": "Reuse approved reference image as an atmospheric background; do not imply it depicts the specific reported event."
+    },
+    {
+      "scene": 7,
+      "id": "07",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-04-pohon-besar.png",
+      "status": "reference_reuse",
+      "purpose": "Reuse approved reference image as an atmospheric background; do not imply it depicts the specific reported event."
+    },
+    {
+      "scene": 8,
+      "id": "08",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-04-pohon-besar.png",
+      "status": "reference_reuse",
+      "purpose": "Reuse approved reference image as an atmospheric background; do not imply it depicts the specific reported event."
+    },
+    {
+      "scene": 9,
+      "id": "09",
+      "file": "episodes/peta-sunyi/taman-festival-ep06/assets/ep06-visual-01-studio-3d.png",
+      "status": "reference_reuse",
+      "purpose": "Reuse approved reference image as an atmospheric background; do not imply it depicts the specific reported event."
+    }
+  ]
+}

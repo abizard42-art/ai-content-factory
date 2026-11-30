@@ -15,3 +15,8 @@ Visual direction: Balinese Gothic Documentary
 - Keep the `STUDIO 3D` sign as a recurring visual identity where appropriate.
 - The crocodile-like decorative head visible in visual 04 is an AI-created atmospheric detail and must not be presented as a verified feature of the real location.
 - Preserve the 16:9 aspect ratio and the cold moonlit, overgrown tropical atmosphere across subsequent assets.
+
+
+## EP06 scene mapping
+
+The nine-scene config intentionally reuses these two approved images as visual references. GitHub Actions can apply scene-specific timing, crop, and editorial overlays, but it does **not** generate new scene-specific artwork. Any future distinct AI visuals must be separately generated or uploaded and approved. Reused images are atmospheric backgrounds only, never evidence of the reported events.
