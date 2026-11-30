@@ -1,0 +1,33 @@
+{
+  "episode_id": "gunung-ciremai-part01",
+  "format": "vertical_9:16",
+  "visual_style": "cinematic photorealistic 3D horror, realistic CGI, detailed natural materials, dramatic flashlight lighting, restrained atmospheric fog, no illustration",
+  "notes": [
+    "All four images are AI reconstructions based on a published testimony.",
+    "Do not depict as documentary evidence or real photographs.",
+    "Keep the same dark Indonesian mountain forest, practical camping tent, and realistic cinematic 3D look across all shots.",
+    "No pencil, graphite, sketch, cartoon, anime, painterly oil, text, logos, gore, or exaggerated monster anatomy."
+  ],
+  "assets": [
+    {
+      "id": "01A",
+      "title": "Malam di tenda Ciremai",
+      "prompt": "Vertical 9:16 cinematic photorealistic 3D horror reconstruction, a small realistic hiking tent at a remote Indonesian tropical mountain campsite at night, dense damp mountain forest surrounding it, faint cold moonlight through leaves, a single warm dim lantern glowing inside the tent, low camera angle, tense empty atmosphere, realistic nylon tent fabric and wet soil, natural cinematic lighting, high detail, grounded believable scene. No people visible, no text, no logos, no pencil, no sketch, no cartoon, no illustration, no gore."
+    },
+    {
+      "id": "02A",
+      "title": "Kaki hitam di celah tenda",
+      "prompt": "Vertical 9:16 extreme close cinematic photorealistic 3D horror reconstruction from inside a hiking tent, a mysterious dark human-like foot partly visible through a narrow gap in the tent flap, flashlight beam illuminating only the toes and unusual slightly raised toenail, the rest of the figure remains completely hidden in darkness, realistic tent fabric texture, suspenseful composition, restrained uncanny detail, realistic CGI, no blood, no gore, no full creature, no text, no logos, no pencil, no sketch, no cartoon, no illustration."
+    },
+    {
+      "id": "03A",
+      "title": "Senter dan suara dari luar",
+      "prompt": "Vertical 9:16 cinematic photorealistic 3D horror reconstruction, view from inside a small hiking tent at night, harsh handheld flashlight beam aimed toward the partly open tent entrance, dark wet Indonesian mountain forest beyond, vague indistinct shadow just outside the entrance but no clearly visible creature, realistic nylon fabric, shallow depth of field, tense suspense, detailed realistic CGI, no written words, no subtitles, no logos, no gore, no pencil, no sketch, no cartoon, no illustration."
+    },
+    {
+      "id": "04A",
+      "title": "Sosok tinggi besar di depan tenda",
+      "prompt": "Vertical 9:16 cinematic photorealistic 3D horror reconstruction in a remote Indonesian mountain forest campsite at night, a very tall broad humanoid silhouette standing several meters in front of a small hiking tent, body surface appears charred and dark as described by a witness, an unnaturally long tongue barely visible in a brief flashlight reveal, keep facial features obscured and anatomy restrained, dramatic flashlight backlight, wet forest foliage, thick darkness, believable cinematic CGI, frightening but non-graphic, no blood, no gore, no text, no logos, no pencil, no sketch, no cartoon, no illustration."
+    }
+  ]
+}

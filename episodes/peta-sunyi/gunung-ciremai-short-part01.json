@@ -1,0 +1,92 @@
+{
+  "episode_id": "peta-sunyi-gunung-ciremai-part01",
+  "title": "Gunung Ciremai: Ada yang Menjawab dari Luar Tenda",
+  "format": {
+    "type": "youtube_shorts",
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_seconds": "80-90"
+  },
+  "visual_style": "cinematic_photorealistic_3d",
+  "speaker_voices": {
+    "NARATOR": "id-ID-ArdiNeural"
+  },
+  "editorial_status": "script_ready_visual_assets_pending",
+  "sources": [
+    {
+      "name": "Correcto, 28 Maret 2021 — Pengalaman Mistis Olan saat Mendaki Gunung Ciremai",
+      "url": "https://correcto.id/beranda/read/44973/pengalaman-mistis-olan-saat-mendaki-gunung-ciremai-diganggu-makhluk-gaib-habis-habisan",
+      "supports": "Wawancara Olan di kanal YouTube Sumar Adi Wijaya; kisah kaki hitam dari sela tenda, ucapan 'hehe, sieun nya?', dan deskripsi sosok tinggi besar seperti terbakar dengan lidah menjulur.",
+      "status": "published_testimony_not_independently_verified"
+    },
+    {
+      "name": "Okezone, 27 Maret 2021 — Cerita Horor Pendaki Diganggu Makhluk Gaib di Gunung Ciremai",
+      "url": "https://women.okezone.com/amp/2021/03/27/406/2385027/cerita-horor-pendaki-diganggu-makhluk-gaib-di-gunung-ciremai",
+      "supports": "Pemberitaan ulang kesaksian Olan dan konteks kejadian saat rombongan bermalam.",
+      "status": "secondary_report_of_testimony"
+    }
+  ],
+  "editorial_notes": [
+    "Fokus Part 1 adalah insiden di sekitar tenda; jangan menambah kejadian yang tidak terdapat dalam kesaksian.",
+    "Semua klaim paranormal disampaikan sebagai cerita atau kesaksian Olan dan temannya, bukan fakta terverifikasi.",
+    "Jangan menambahkan dialog selain kutipan 'Hehe, sieun nya?' yang dilaporkan sumber.",
+    "Jangan mengarang detail wajah, pakaian, anatomi, atau identitas sosok tinggi besar di luar deskripsi sumber.",
+    "Visual AI adalah rekonstruksi artistik berdasarkan deskripsi kesaksian, bukan foto, rekaman, atau bukti kejadian.",
+    "Jumpscare hanya satu momen singkat pada reveal sosok; jangan menutupi narasi atau membuat gore.",
+    "Gaya visual wajib cinematic photorealistic 3D horror; bukan pencil, graphite, sketch, ilustrasi kartun, atau Gothic oil painting.",
+    "Format output Shorts vertikal 9:16, 1080x1920, 30 fps. Review manual sebelum publikasi."
+  ],
+  "map": {
+    "query": "Gunung Ciremai, Jawa Barat, Indonesia",
+    "title": "GUNUNG CIREMAI",
+    "subtitle": "JAWA BARAT • LOKASI KISAH",
+    "pin_label": "GUNUNG CIREMAI",
+    "footer": "PETA LOKASI • INDONESIA"
+  },
+  "fact": {
+    "heading": "SUMBER CERITA",
+    "lines": [
+      "Kesaksian Olan dalam wawancara YouTube",
+      "Diberitakan Correcto dan Okezone",
+      "Kisah paranormal belum terverifikasi"
+    ],
+    "highlight": "KESAKSIAN • BUKAN BUKTI"
+  },
+  "end": {
+    "title": "APA YANG ADA DI LUAR TENDA?",
+    "subtitle": "GUNUNG CIREMAI • PART 1",
+    "cta": "LANJUT PART 2"
+  },
+  "scenes": [
+    {
+      "shot": "01A",
+      "title": "MALAM DI TENDA CIREMAI",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Malam itu, Olan dan teman-temannya bermalam di Gunung Ciremai. Salah satu teman mereka keluar dari tenda untuk buang air kecil. Tapi beberapa saat kemudian, sesuatu muncul dari celah kain tenda. Dan yang mereka lihat… bukan seperti kaki manusia biasa."
+    },
+    {
+      "shot": "02A",
+      "title": "KAKI HITAM DI CELAH TENDA",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Menurut cerita Olan, sebuah kaki berwarna hitam terlihat menyembul dari sela tenda. Mereka mengarahkan senter ke arahnya. Jempol kakinya tampak aneh, dengan kuku yang sedikit terangkat. Mereka terdiam. Tidak ada yang berani mendekat."
+    },
+    {
+      "shot": "03A",
+      "title": "SUARA DARI LUAR",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Lalu terdengar suara dari luar tenda. Bukan panggilan teman mereka. Sosok itu justru berkata, 'Hehe… sieun nya?' Artinya, 'Takut, ya?' Olan dan temannya langsung kabur. Mereka kemudian menemukan teman yang tadi keluar sudah berada di tenda rombongan lain."
+    },
+    {
+      "shot": "04A",
+      "title": "SOSOK TINGGI DI DEPAN TENDA",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Setelah pendakian selesai, teman itu baru menceritakan apa yang dilihatnya saat hendak kembali. Menurut pengakuannya, ada sosok tinggi besar berdiri di depan tenda. Tubuhnya seperti terbakar, dengan lidah menjulur panjang. Itulah gambaran yang diceritakan Olan. Apa yang sebenarnya mereka lihat? Kisah pendakian itu ternyata belum selesai."
+    }
+  ]
+}
