@@ -8,7 +8,7 @@ and vignette to avoid repeating the exact same still.
 import json
 from pathlib import Path
 
-from PIL import Image, ImageEnhance, ImageFilter, ImageOps
+from PIL import Image, ImageEnhance, ImageOps
 
 CONFIG = Path("episodes/peta-sunyi/taman-festival-studio-3d-ep06.json")
 OUTPUT = Path("work/assets")
@@ -44,25 +44,27 @@ def crop_at_focal(image, focal, zoom):
 
 
 def vignette(size, strength):
+    # Build the radial mask at 1/8 resolution, then upscale smoothly.
+    # This avoids tens of millions of Python pixel-loop iterations per episode.
     w, h = size
-    mask = Image.new("L", size, 255)
+    scale = 8
+    small_w, small_h = max(1, w // scale), max(1, h // scale)
+    mask = Image.new("L", (small_w, small_h), 255)
     pixels = mask.load()
-    cx, cy = w / 2, h / 2
+    cx, cy = small_w / 2, small_h / 2
     max_dist = (cx * cx + cy * cy) ** 0.5
-    for y in range(h):
-        for x in range(w):
+    for y in range(small_h):
+        for x in range(small_w):
             dist = ((x - cx) ** 2 + (y - cy) ** 2) ** 0.5 / max_dist
             pixels[x, y] = max(0, min(255, int(255 * (1 - strength * dist ** 2))))
-    return mask
+    return mask.resize(size, Image.Resampling.BICUBIC)
 
 
 def apply_grade(image, index):
     image = ImageEnhance.Brightness(image).enhance(BRIGHTNESS[index])
     image = ImageEnhance.Contrast(image).enhance(CONTRAST[index])
     image = ImageEnhance.Color(image).enhance(0.48 if index not in (3, 8) else 0.35)
-    # Soft grain and edge falloff add texture without adding objects or claims.
-    gray = ImageOps.grayscale(image)
-    edges = gray.filter(ImageFilter.GaussianBlur(28))
+    # Edge falloff adds texture without adding objects or claims.
     dark = Image.new("RGB", image.size, (8, 10, 12))
     strength = 0.28 + (index % 3) * 0.035
     mask = vignette(image.size, strength)
