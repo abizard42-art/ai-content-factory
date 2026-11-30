@@ -1,0 +1,92 @@
+{
+  "episode_id": "peta-sunyi-gunung-ciremai-part02",
+  "title": "Gunung Ciremai: Mereka Bukan Satu-satunya yang Mendaki?",
+  "format": {
+    "type": "youtube_shorts",
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_seconds": "80-90"
+  },
+  "visual_style": "hyperrealistic_cinematic_live_action_horror",
+  "speaker_voices": {
+    "NARATOR": "id-ID-ArdiNeural"
+  },
+  "editorial_status": "script_ready_visual_assets_pending",
+  "sources": [
+    {
+      "name": "Correcto, 28 Maret 2021 — Pengalaman Mistis Olan saat Mendaki Gunung Ciremai",
+      "url": "https://correcto.id/beranda/read/44973/pengalaman-mistis-olan-saat-mendaki-gunung-ciremai-diganggu-makhluk-gaib-habis-habisan",
+      "supports": "Kesaksian Olan tentang rombongan yang tetap melanjutkan pendakian, bertemu sepasang pendaki yang menurut mereka tidak seharusnya ada, mendengar suara adzan, seorang teman perempuan terjatuh dan tidak bisa bangkit, lalu rombongan memutuskan tidak melanjutkan pendakian.",
+      "status": "published_testimony_not_independently_verified"
+    },
+    {
+      "name": "Okezone, 27 Maret 2021 — Cerita Horor Pendaki Diganggu Makhluk Gaib di Gunung Ciremai",
+      "url": "https://women.okezone.com/amp/2021/03/27/406/2385027/cerita-horor-pendaki-diganggu-makhluk-gaib-di-gunung-ciremai",
+      "supports": "Pemberitaan ulang kesaksian Olan mengenai pertemuan dengan sepasang pendaki, teman yang jatuh dan tidak bisa bangkit, serta keputusan menghentikan pendakian.",
+      "status": "secondary_report_of_testimony"
+    }
+  ],
+  "editorial_notes": [
+    "Part 2 melanjutkan setelah insiden tenda: rombongan tetap bergerak, mengalami kejadian ganjil di jalur, lalu batal menuju puncak dan terpaksa bermalam lagi.",
+    "Seluruh kejadian paranormal disampaikan sebagai kesaksian Olan, bukan fakta yang terverifikasi secara independen.",
+    "Jangan mengarang dialog, identitas pasangan pendaki, detail wajah, pakaian, atau sebab teman perempuan itu jatuh.",
+    "Visual AI adalah rekonstruksi artistik, bukan foto, rekaman, atau bukti kejadian.",
+    "Gaya visual wajib hyper-realistic cinematic live-action horror CGI; bukan pencil, graphite, sketch, kartun, anime, atau lukisan.",
+    "Gunakan gerak kamera dan variasi komposisi antarscene agar video tidak terasa seperti slideshow; jangan menambahkan peristiwa baru.",
+    "Jumpscare maksimal satu dan hanya jika relevan; utamakan suspense dan realisme.",
+    "Format output Shorts vertikal 9:16, 1080x1920, 30 fps. Review manual sebelum publikasi."
+  ],
+  "map": {
+    "query": "Gunung Ciremai, Jawa Barat, Indonesia",
+    "title": "GUNUNG CIREMAI",
+    "subtitle": "JAWA BARAT • LOKASI KISAH",
+    "pin_label": "GUNUNG CIREMAI",
+    "footer": "PETA LOKASI • INDONESIA"
+  },
+  "fact": {
+    "heading": "CATATAN SUMBER",
+    "lines": [
+      "Kesaksian Olan dalam wawancara YouTube",
+      "Diberitakan Correcto dan Okezone",
+      "Klaim paranormal belum terverifikasi"
+    ],
+    "highlight": "KESAKSIAN • BUKAN BUKTI"
+  },
+  "end": {
+    "title": "MALAM TERAKHIR MEREKA",
+    "subtitle": "GUNUNG CIREMAI • PART 2",
+    "cta": "LANJUT PART 3"
+  },
+  "scenes": [
+    {
+      "shot": "01A",
+      "title": "MEREKA TETAP MELANJUTKAN",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Setelah kejadian di tenda, Olan dan dua temannya sebenarnya tidak ingin melanjutkan pendakian. Tapi rombongan lain meyakinkan mereka untuk tetap berjalan. Mereka pun kembali menyusuri jalur Ciremai. Namun, perjalanan itu justru membawa kejadian yang semakin sulit dijelaskan."
+    },
+    {
+      "shot": "02A",
+      "title": "DUA PENDAKI DI JALUR SEPI",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Menurut kesaksian Olan, di tengah perjalanan mereka berpapasan dengan sepasang pendaki. Awalnya terlihat biasa. Tapi belakangan, rombongan itu merasa janggal. Mereka mengaku hanya rombongan merekalah yang sedang mendaki saat itu. Jadi, siapa dua orang yang baru saja mereka temui?"
+    },
+    {
+      "shot": "03A",
+      "title": "TEMAN MEREKA TIBA-TIBA JATUH",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Belum selesai dengan kejadian itu, seorang teman perempuan mereka tiba-tiba terjatuh. Yang membuat panik, ia tidak bisa bangkit lagi. Olan juga menceritakan adanya suara adzan yang terdengar di jalur, padahal menurut rombongan, suara itu terasa tidak masuk akal di lokasi mereka."
+    },
+    {
+      "shot": "04A",
+      "title": "TERPAKSA BERMALAM LAGI",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Akhirnya mereka memutuskan tidak meneruskan perjalanan ke puncak. Hari mulai gelap, tenaga terkuras, dan mereka tak punya pilihan selain bermalam sekali lagi. Tapi menurut Olan, malam itu justru menjadi bagian paling mengerikan. Salah satu temannya, Martha, tiba-tiba mengalami kejadian yang membuat seluruh rombongan panik."
+    }
+  ]
+}
