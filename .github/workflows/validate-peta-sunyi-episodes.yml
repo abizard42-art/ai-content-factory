@@ -29,19 +29,56 @@ jobs:
           python -m unittest discover -s tests -p 'test_peta_sunyi_humanizer.py'
           python - <<'PY'
           import json, pathlib
+
+          # Existing episodes intentionally use different scene counts.
+          # Keep their known contracts explicit instead of forcing every
+          # package to nine scenes.
+          expected_scene_counts = {
+              "gedung-merdeka-asia-afrika": 9,
+              "goa-jepang-dago-pakar": 9,
+              "kerkhof-leuwigajah-cimahi": 9,
+              "long-horror-lembang-camping": 10,
+              "observatorium-bosscha-lembang": 8,
+              "penjara-banceuy-bandung": 8,
+              "radio-malabar-gunung-puntang": 9,
+              "rs-dustira-cimahi": 9,
+              "taman-festival-bali": 9,
+              "taman-festival-bali-ep02": 9,
+              "taman-festival-bali-ep03": 9,
+              "taman-festival-bali-ep04": 9,
+              "teaser-lembang-camping": 5,
+              "villa-isola-bandung": 9,
+          }
+
           for config_path in pathlib.Path("episodes/peta-sunyi").glob("*.json"):
-              config=json.loads(config_path.read_text(encoding="utf-8"))
-              slug=config["episode_id"]
-              manifest_path=pathlib.Path("assets/peta-sunyi")/slug/"asset-manifest.json"
-              manifest=json.loads(manifest_path.read_text(encoding="utf-8"))
-              manifest_ids={item["id"] for item in manifest["assets"]}
-              missing=sorted({scene["shot"] for scene in config["scenes"] if scene["kind"]=="ai"}-manifest_ids)
+              config = json.loads(config_path.read_text(encoding="utf-8"))
+              slug = config["episode_id"]
+
+              # Studio 3D EP06 has its own manifest layout and dedicated
+              # validator; do not route it through the legacy package schema.
+              if slug == "taman-festival-studio-3d-ep06":
+                  print("EPISODE_CONFIG_DELEGATED=taman-festival-studio-3d-ep06")
+                  continue
+
+              if slug not in expected_scene_counts:
+                  raise SystemExit(f"{slug}: missing expected scene-count contract")
+
+              manifest_path = pathlib.Path("assets/peta-sunyi") / slug / "asset-manifest.json"
+              manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+              manifest_ids = {item["id"] for item in manifest["assets"]}
+              missing = sorted({
+                  scene["shot"] for scene in config["scenes"]
+                  if scene.get("kind") == "ai" and scene.get("shot")
+              } - manifest_ids)
               if missing:
                   raise SystemExit(f"{slug}: missing AI asset IDs: {missing}")
-              expected = 5 if slug == "teaser-lembang-camping" else 9
-              if len(config["scenes"]) != expected:
-                  raise SystemExit(f"{slug}: expected {expected} scenes, got {len(config['scenes'])}")
-              print(f"EPISODE_CONFIG_OK={slug}; scenes={len(config['scenes'])}; assets={len(manifest_ids)}")
+
+              expected = expected_scene_counts[slug]
+              actual = len(config["scenes"])
+              if actual != expected:
+                  raise SystemExit(f"{slug}: expected {expected} scenes, got {actual}")
+
+              print(f"EPISODE_CONFIG_OK={slug}; scenes={actual}; assets={len(manifest_ids)}")
           PY
       - name: Validate workflow YAML syntax
         run: |

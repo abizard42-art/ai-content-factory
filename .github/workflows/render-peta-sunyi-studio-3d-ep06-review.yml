@@ -75,6 +75,10 @@ jobs:
           sudo apt-get install -y ffmpeg fonts-dejavu-core
           python -m pip install --upgrade pip
           python -m pip install pillow edge-tts
+      - name: Generate nine distinct scene framings from the two approved references
+        run: |
+          python -m py_compile scripts/peta-sunyi/generate_ep06_reference_variations.py
+          python scripts/peta-sunyi/generate_ep06_reference_variations.py
       - name: Validate renderer syntax and subtitle regression tests
         run: |
           python -m py_compile scripts/peta-sunyi/render_long_horror.py

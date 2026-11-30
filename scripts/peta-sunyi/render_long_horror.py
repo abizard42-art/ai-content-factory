@@ -255,7 +255,7 @@ def main():
 
     # Check every mapped visual before the first TTS request.
     for scene in cfg.get("scenes", []):
-        mapped = scene.get("asset_file")
+        mapped = scene.get("render_asset_file") or scene.get("asset_file")
         src = pathlib.Path(mapped) if mapped else ASSETS / ("peta-sunyi-" + str(scene["shot"]) + ".jpg")
         if mapped and not src.is_absolute():
             src = pathlib.Path.cwd() / src
@@ -280,7 +280,7 @@ def main():
         )
         length=duration(audio)+0.45
         print(f"TTS_DIRECTION={speaker}; delivery={delivery}; rate={rate}; pitch={scene.get('tts_pitch', '+0Hz')}")
-        mapped = scene.get("asset_file")
+        mapped = scene.get("render_asset_file") or scene.get("asset_file")
         src = pathlib.Path(mapped) if mapped else ASSETS / ("peta-sunyi-" + str(scene["shot"]) + ".jpg")
         if mapped and not src.is_absolute():
             src = pathlib.Path.cwd() / src
