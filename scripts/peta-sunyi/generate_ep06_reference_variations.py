@@ -17,12 +17,18 @@ SIZE = (1920, 1080)
 # Focal points are normalized (0..1) and intentionally vary by scene.
 # The source alternates according to the approved scene-to-master mapping in the config.
 FOCAL_POINTS = [
-    (0.50, 0.50), (0.34, 0.50), (0.66, 0.48),
-    (0.50, 0.36), (0.50, 0.58), (0.72, 0.52),
-    (0.28, 0.46), (0.52, 0.68), (0.50, 0.42),
+    (0.50, 0.50),  # 01: full establishing view
+    (0.52, 0.28),  # 02: upper facade and Studio 3D sign
+    (0.52, 0.62),  # 03: dark stage opening
+    (0.48, 0.82),  # 04: empty seats leading toward the stage
+    (0.50, 0.56),  # 05: tree trunk and roots
+    (0.88, 0.56),  # 06: side wall / edge of the building
+    (0.25, 0.78),  # 07: exposed tree roots
+    (0.68, 0.30),  # 08: canopy and dark path
+    (0.50, 0.50),  # 09: return to the wide Studio 3D view
 ]
-ZOOM = [1.00, 1.12, 1.18, 1.08, 1.15, 1.20, 1.10, 1.16, 1.24]
-BRIGHTNESS = [0.82, 0.78, 0.72, 0.68, 0.76, 0.70, 0.66, 0.62, 0.58]
+ZOOM = [1.00, 1.65, 1.75, 1.55, 1.25, 1.60, 1.65, 1.50, 1.18]
+BRIGHTNESS = [0.88, 0.84, 0.80, 0.78, 0.86, 0.80, 0.78, 0.76, 0.84]
 CONTRAST = [1.12, 1.18, 1.24, 1.20, 1.18, 1.25, 1.22, 1.28, 1.30]
 
 
