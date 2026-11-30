@@ -68,7 +68,7 @@ jobs:
               manifest_ids = {item["id"] for item in manifest["assets"]}
               missing = sorted({
                   scene["shot"] for scene in config["scenes"]
-                  if scene["kind"] == "ai"
+                  if scene.get("kind") == "ai" and scene.get("shot")
               } - manifest_ids)
               if missing:
                   raise SystemExit(f"{slug}: missing AI asset IDs: {missing}")
