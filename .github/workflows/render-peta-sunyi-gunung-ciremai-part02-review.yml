@@ -47,11 +47,11 @@ jobs:
           set -euo pipefail
           python -m py_compile scripts/peta-sunyi/render_episode.py
           python scripts/peta-sunyi/render_episode.py
-          test -s output/peta-sunyi-gunung-ciremai-part02-review.mp4
+          test -s output/gunung-ciremai-part02-review.mp4
       - name: Upload review MP4 artifact
         uses: actions/upload-artifact@v4
         with:
           name: peta-sunyi-gunung-ciremai-part02-short-review
-          path: output/peta-sunyi-gunung-ciremai-part02-review.mp4
+          path: output/gunung-ciremai-part02-review.mp4
           if-no-files-found: error
           retention-days: 7
