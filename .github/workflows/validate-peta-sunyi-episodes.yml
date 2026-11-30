@@ -1,4 +1,5 @@
 name: Validate Peta Sunyi episode package
+# Keep the validation workflow in sync with the package's explicit scene-count rules.
 
 on:
   pull_request:
