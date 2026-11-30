@@ -1,0 +1,57 @@
+name: Render Peta Sunyi Gunung Ciremai Shorts Part 1
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install --upgrade pip
+          python -m pip install pillow edge-tts
+      - name: Download four portrait visual assets
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: |
+          set -euo pipefail
+          test -n "$SUPABASE_URL"
+          test -n "$SUPABASE_SECRET_KEY"
+          mkdir -p work/assets output
+          for id in 01A 02A 03A 04A; do
+            file="peta-sunyi-$id.jpg"
+            url="${SUPABASE_URL}/storage/v1/object/visual-assets/peta-sunyi/gunung-ciremai-part01/$file"
+            status=$(curl --silent --show-error --output "work/assets/$file" --write-out "%{http_code}" \
+              "$url" -H "apikey: $SUPABASE_SECRET_KEY" -H "Authorization: Bearer $SUPABASE_SECRET_KEY" || true)
+            if [ "$status" != "200" ]; then
+              echo "ERROR: Gagal mengambil $file (HTTP $status)."
+              exit 1
+            fi
+            test -s "work/assets/$file"
+            echo "ASSET_OK=$file"
+          done
+      - name: Render 9:16 Shorts review cut
+        env:
+          EPISODE_CONFIG: episodes/peta-sunyi/gunung-ciremai-short-part01.json
+          TTS_VOICE: id-ID-ArdiNeural
+        run: |
+          set -euo pipefail
+          python -m py_compile scripts/peta-sunyi/render_episode.py
+          python scripts/peta-sunyi/render_episode.py
+          test -s output/peta-sunyi-gunung-ciremai-part01-review.mp4
+      - name: Upload review MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: peta-sunyi-gunung-ciremai-part01-short-review
+          path: output/peta-sunyi-gunung-ciremai-part01-review.mp4
+          if-no-files-found: error
+          retention-days: 7
