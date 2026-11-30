@@ -1,6 +1,11 @@
 import copy
 import unittest
-from scripts.peta_sunyi.humanize_narration import collect_targets, apply_rewrites
+import runpy
+from pathlib import Path
+
+_humanizer = runpy.run_path(str(Path(__file__).resolve().parents[1] / "scripts" / "peta-sunyi" / "humanize_narration.py"))
+collect_targets = _humanizer["collect_targets"]
+apply_rewrites = _humanizer["apply_rewrites"]
 
 class HumanizerShapeTests(unittest.TestCase):
     def test_episode_only_changes_scene_text(self):

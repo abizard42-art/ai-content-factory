@@ -1,0 +1,34 @@
+{
+  "episode_id": "gunung-ciremai-part02",
+  "format": "vertical_9:16",
+  "visual_style": "hyper-realistic live-action cinematic horror CGI, photoreal human proportions, physically based materials, natural skin and fabric texture, realistic Indonesian tropical mountain environment, cinematic lensing and practical lighting",
+  "notes": [
+    "All images are AI reconstructions based on Olan's published testimony, not documentary photographs or evidence.",
+    "Keep a consistent small hiking group, realistic outdoor clothing, and the same humid Indonesian mountain forest across all shots.",
+    "Hyper-realistic live-action film still aesthetic; no illustration, pencil, graphite, sketch, cartoon, anime, painterly style, text, logos, gore, or fantasy embellishments.",
+    "Compose each square source image for a 9:16 vertical center crop; keep faces and story-critical subjects in the central vertical third.",
+    "No invented dialogue, identifiable real people, or extra supernatural anatomy."
+  ],
+  "assets": [
+    {
+      "id": "01A",
+      "title": "Rombongan kembali menyusuri jalur",
+      "prompt": "Hyper-realistic live-action cinematic horror film still, square source composed for a 9:16 vertical center crop with all important subjects centered. A small group of Indonesian adult hikers in practical, ordinary hiking clothes cautiously moving along a narrow Mount Ciremai forest trail after a frightening night, humid tropical mountain vegetation, damp soil, early overcast morning light filtering through dense canopy, natural skin and fabric detail, realistic backpacks and trekking gear, documentary-level physical realism with subtle psychological dread, 35mm cinema lens, believable lighting, high dynamic range, no visible monsters, no text, no logos, no gore, no illustration, no pencil, no sketch, no cartoon, no anime."
+    },
+    {
+      "id": "02A",
+      "title": "Dua pendaki misterius di kejauhan",
+      "prompt": "Hyper-realistic live-action cinematic horror film still, square source composed for a 9:16 vertical center crop. View from behind a small group of Indonesian hikers on a narrow remote mountain trail; far ahead, two ordinary human hikers are seen walking away between dense tropical trees, their faces indistinguishable and clothing generic, atmospheric depth and realistic mountain mist, natural daylight fading under thick canopy, unsettling sense of isolation without supernatural visual effects, photorealistic human scale and anatomy, cinematic long-lens composition, detailed wet leaves and trail textures, no text, no logos, no extra figures, no fantasy glow, no gore, no illustration, no pencil, no sketch, no cartoon, no anime."
+    },
+    {
+      "id": "03A",
+      "title": "Seorang pendaki perempuan terjatuh",
+      "prompt": "Hyper-realistic live-action cinematic horror film still, square source composed for a 9:16 vertical center crop. On a steep, damp Mount Ciremai hiking trail, an adult Indonesian woman hiker has fallen and is sitting low on the ground, visibly exhausted and unable to stand while two hiking companions urgently reach toward her to help. Respectful non-graphic depiction, no visible injury or blood, realistic outdoor clothing, backpacks, wet soil, roots and tropical mountain vegetation, natural overcast light, tense handheld movie-camera framing, lifelike skin texture and realistic body proportions, no text, no logos, no gore, no illustration, no pencil, no sketch, no cartoon, no anime."
+    },
+    {
+      "id": "04A",
+      "title": "Malam kedua di perkemahan",
+      "prompt": "Hyper-realistic live-action cinematic horror film still, square source composed for a 9:16 vertical center crop. A small group of exhausted Indonesian adult hikers gathered close to a single dimly lit camping tent at night on a remote Mount Ciremai forest campsite, one woman sitting quietly among them while the others look tense and worried, deep black tropical forest surrounding the campsite, realistic headlamps and weak lantern light, damp tent fabric, subtle ground mist, practical cinematic lighting, natural human expressions, believable live-action horror film aesthetic, no supernatural creature visible yet, no text, no logos, no gore, no illustration, no pencil, no sketch, no cartoon, no anime."
+    }
+  ]
+}
