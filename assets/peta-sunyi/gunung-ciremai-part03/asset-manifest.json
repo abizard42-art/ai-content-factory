@@ -1,0 +1,36 @@
+{
+  "episode_id": "gunung-ciremai-part03",
+  "format": "vertical_9:16",
+  "visual_style": "hyper-realistic live-action cinematic horror CGI, photoreal human proportions, physically based materials, natural skin and fabric texture, realistic Indonesian tropical mountain environment, cinematic lensing and practical lighting",
+  "notes": [
+    "All images are AI reconstructions based on Olan's published testimony, not documentary photographs or evidence.",
+    "Keep the same small hiking group, ordinary outdoor clothing, tent and humid Indonesian mountain forest across all shots.",
+    "Martha is one adult Indonesian woman hiker; do not portray her as a monster or caricature.",
+    "The other woman who previously fell and later ran toward the cliff is a separate character from Martha.",
+    "Hyper-realistic live-action film still aesthetic; no illustration, pencil, graphite, sketch, cartoon, anime, painterly style, text, logos, gore, or fantasy embellishments.",
+    "Compose each square source image for a 9:16 vertical center crop; keep faces and story-critical subjects in the central vertical third.",
+    "No invented dialogue, identifiable real people, or extra supernatural anatomy."
+  ],
+  "assets": [
+    {
+      "id": "01A",
+      "title": "Martha mencengkeram tangan Olan di tenda",
+      "prompt": "Hyper-realistic live-action cinematic horror film still, square source composed for a 9:16 vertical center crop with all important subjects centered. Inside a modest hiking tent at night on Mount Ciremai, an adult Indonesian woman hiker named Martha sits in the foreground gripping the wrist of another adult hiker who is trying to help her, her expression distressed and frightened, not monstrous. A dim camping lantern casts realistic warm light across damp tent fabric while deep forest darkness presses outside. Two worried hiking companions are partially visible behind them. Natural human anatomy, authentic Indonesian hiking clothes, believable skin texture, tense intimate handheld cinema framing, subtle psychological horror, no text, no logos, no gore, no glowing eyes, no supernatural anatomy, no illustration, no pencil, no sketch, no cartoon, no anime."
+    },
+    {
+      "id": "02A",
+      "title": "Rombongan berusaha menenangkan Martha",
+      "prompt": "Hyper-realistic live-action cinematic horror film still, square source composed for a 9:16 vertical center crop. At a remote Mount Ciremai campsite at night, several Indonesian adult hikers gather around an adult woman sitting beside a tent, trying to calm her. One man is shown praying with a serious expression while another companion watches anxiously. Martha's head is slightly tilted back and her posture tense, but she remains a realistic human being, not a supernatural creature. Dim lantern and headlamp practical lighting, deep black tropical forest, damp tent, natural skin and fabric detail, cinematic chiaroscuro, restrained psychological horror, no text, no logos, no gore, no monster, no extra limbs, no illustration, no pencil, no sketch, no cartoon, no anime."
+    },
+    {
+      "id": "03A",
+      "title": "Teman perempuan berlari menjauh dari tenda menuju jalur berbahaya",
+      "prompt": "Hyper-realistic live-action cinematic horror film still, square source composed for a 9:16 vertical center crop. On a dark, steep Mount Ciremai mountain trail near a forested drop-off, a separate adult Indonesian woman hiker who had earlier fallen is suddenly moving away from the campsite toward the dangerous trail edge, while two companions urgently reach out to stop her from a safe distance. Show the cliffside danger through the sloping terrain and dark drop beyond the trail, but do not depict a fall or injury. Nighttime headlamp beams cut through light mountain mist, realistic hiking clothing and backpacks, dynamic but believable motion, tense handheld film framing, no text, no logos, no gore, no illustration, no pencil, no sketch, no cartoon, no anime."
+    },
+    {
+      "id": "04A",
+      "title": "Rombongan bersiap turun setelah Martha sadar",
+      "prompt": "Hyper-realistic live-action cinematic horror film still, square source composed for a 9:16 vertical center crop. Early morning at a remote Mount Ciremai campsite, a small group of exhausted Indonesian adult hikers carefully packs their tents and backpacks before descending. Martha sits upright and appears conscious, quiet and emotionally drained, while another woman and two male companions prepare supplies nearby. Pale dawn light filters through dense tropical mountain forest, damp ground, realistic tent fabric and hiking equipment, subtle relief mixed with exhaustion, documentary-level live-action realism, cinematic 35mm lens, no text, no logos, no supernatural figure, no gore, no illustration, no pencil, no sketch, no cartoon, no anime."
+    }
+  ]
+}
