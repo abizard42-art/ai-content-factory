@@ -1,0 +1,99 @@
+{
+  "episode_id": "gunung-ciremai-part03",
+  "title": "Gunung Ciremai: Malam Terakhir Martha",
+  "format": {
+    "type": "youtube_shorts",
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_seconds": "80-90"
+  },
+  "visual_style": "hyperrealistic_cinematic_live_action_horror",
+  "speaker_voices": {
+    "NARATOR": "id-ID-ArdiNeural"
+  },
+  "editorial_status": "script_ready_visual_assets_pending",
+  "sources": [
+    {
+      "name": "Correcto, 28 Maret 2021 — Pengalaman Mistis Olan saat Mendaki Gunung Ciremai",
+      "url": "https://correcto.id/beranda/read/44973/pengalaman-mistis-olan-saat-mendaki-gunung-ciremai-diganggu-makhluk-gaib-habis-habisan",
+      "supports": "Kesaksian Olan tentang insiden Martha pada malam terakhir, upaya teman-temannya menenangkan Martha, teman perempuan lain yang berlari ke arah jurang, Martha kembali sadar, dan rombongan turun dengan selamat.",
+      "status": "published_testimony_not_independently_verified"
+    },
+    {
+      "name": "Okezone, 27 Maret 2021 — Cerita Horor Pendaki Diganggu Makhluk Gaib di Gunung Ciremai",
+      "url": "https://women.okezone.com/amp/2021/03/27/406/2385027/cerita-horor-pendaki-diganggu-makhluk-gaib-di-gunung-ciremai",
+      "supports": "Pemberitaan ulang kesaksian Olan mengenai insiden Martha dan kejadian pada malam terakhir pendakian.",
+      "status": "secondary_report_of_testimony"
+    },
+    {
+      "name": "Wawancara pengalaman pendakian Gunung Ciremai — Sumar Adi Wijaya",
+      "url": "https://www.youtube.com/watch?v=NsUxhyMeNmk",
+      "supports": "Video wawancara/cerita yang menjadi rujukan pemberitaan pengalaman Olan.",
+      "status": "original_interview_context"
+    }
+  ],
+  "editorial_notes": [
+    "Part 3 adalah penutup seri berdasarkan kesaksian Olan tentang malam terakhir rombongan di Gunung Ciremai.",
+    "Klaim kerasukan dan unsur paranormal adalah cara saksi menggambarkan pengalamannya, bukan fakta yang terverifikasi secara independen.",
+    "Jangan mengarang dialog selain kutipan pendek yang dilaporkan sumber; jangan menambah penyebab atau diagnosis kondisi Martha.",
+    "Jangan menghakimi Martha atau menyatakan pengalaman masa lalunya sebagai penyebab kejadian. Cukup sebut ia kemudian menceritakan pengalaman pribadi dari pendakian sebelumnya.",
+    "Teman perempuan yang sebelumnya jatuh dan kemudian berlari ke arah jurang adalah orang yang berbeda dari Martha; jangan tertukar.",
+    "Visual AI adalah rekonstruksi artistik, bukan foto, rekaman, atau bukti kejadian.",
+    "Gaya visual wajib hyper-realistic cinematic live-action horror CGI; bukan pencil, graphite, sketch, kartun, anime, atau lukisan.",
+    "Jumpscare maksimal satu, ringan, tanpa gore; utamakan ketegangan psikologis dan ekspresi manusia yang realistis.",
+    "Format output Shorts vertikal 9:16, 1080x1920, 30 fps. Review manual sebelum publikasi."
+  ],
+  "map": {
+    "query": "Gunung Ciremai, Jawa Barat, Indonesia",
+    "title": "GUNUNG CIREMAI",
+    "subtitle": "JAWA BARAT • LOKASI KISAH",
+    "pin_label": "GUNUNG CIREMAI",
+    "footer": "PETA LOKASI • INDONESIA"
+  },
+  "fact": {
+    "heading": "CATATAN SUMBER",
+    "lines": [
+      "Kesaksian Olan dalam wawancara",
+      "Diberitakan Correcto dan Okezone",
+      "Klaim paranormal belum terverifikasi"
+    ],
+    "highlight": "KESAKSIAN • BUKAN BUKTI"
+  },
+  "end": {
+    "title": "MEREKA TURUN DENGAN SELAMAT",
+    "subtitle": "GUNUNG CIREMAI • PART 3",
+    "cta": "TAMAT • PETA SUNYI"
+  },
+  "scenes": [
+    {
+      "shot": "01A",
+      "title": "MARTHA TIBA-TIBA BERUBAH",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Malam terakhir di Gunung Ciremai. Menurut kesaksian Olan, Martha tiba-tiba mengalami kondisi yang membuat seluruh rombongan panik. Saat Olan mencoba menolongnya, Martha justru mencengkeram tangannya dan berulang kali berkata, jangan bawa aku turun. Suasana di sekitar tenda langsung berubah mencekam."
+    },
+    {
+      "shot": "02A",
+      "title": "MEREKA BERUSAHA MENENANGKAN MARTHA",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Teman-teman mereka mulai mengumandangkan adzan dan membaca surat-surat pendek. Namun, menurut cerita Olan, keadaan Martha justru semakin sulit dikendalikan. Gerakannya berubah, kepalanya mendongak, lalu suaranya berganti-ganti. Tidak ada yang tahu apa yang sebenarnya sedang terjadi."
+    },
+    {
+      "shot": "03A",
+      "title": "SATU TEMAN LAIN BERLARI KE ARAH JURANG",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Di tengah kepanikan itu, teman perempuan yang sebelumnya terjatuh mendadak bangkit dan berlari ke arah jurang. Rombongan segera berusaha menghentikannya. Olan kemudian menceritakan bahwa kondisi kaki temannya itu terlihat memar. Malam itu, mereka menghadapi lebih dari satu keadaan darurat."
+    },
+    {
+      "shot": "04A",
+      "title": "PAGI ITU MEREKA AKHIRNYA TURUN",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Setelah beberapa waktu, Martha akhirnya kembali sadar. Saat rombongan bersiap turun, ia menceritakan pengalaman pribadinya saat pernah mendaki Ciremai pada 2013. Olan dan teman-temannya akhirnya berhasil kembali dengan selamat. Tapi bagi mereka, malam terakhir itu bukan malam yang mudah dilupakan. Inilah akhir kesaksian pendakian mereka."
+    }
+  ]
+}
