@@ -35,6 +35,8 @@ jobs:
               slug=config["episode_id"]
               if slug == "taman-festival-studio-3d-ep06":
                   manifest_path=pathlib.Path("episodes/peta-sunyi/taman-festival-ep06/assets/asset-manifest.json")
+              elif slug == "peta-sunyi-gunung-ciremai-part01":
+                  manifest_path=pathlib.Path("assets/peta-sunyi/gunung-ciremai-part01/asset-manifest.json")
               else:
                   manifest_path=pathlib.Path("assets/peta-sunyi")/slug/"asset-manifest.json"
               manifest=json.loads(manifest_path.read_text(encoding="utf-8"))
