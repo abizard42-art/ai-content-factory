@@ -1,5 +1,5 @@
 name: Validate Peta Sunyi episode package
-# Keep the validation workflow in sync with the package's explicit scene-count rules.
+# Keep validation rules aligned with episode-specific scene counts and legacy manifest locations.
 
 on:
   pull_request:
@@ -33,7 +33,10 @@ jobs:
           for config_path in pathlib.Path("episodes/peta-sunyi").glob("*.json"):
               config=json.loads(config_path.read_text(encoding="utf-8"))
               slug=config["episode_id"]
-              manifest_path=pathlib.Path("assets/peta-sunyi")/slug/"asset-manifest.json"
+              if slug == "taman-festival-studio-3d-ep06":
+                  manifest_path=pathlib.Path("episodes/peta-sunyi/taman-festival-ep06/assets/asset-manifest.json")
+              else:
+                  manifest_path=pathlib.Path("assets/peta-sunyi")/slug/"asset-manifest.json"
               manifest=json.loads(manifest_path.read_text(encoding="utf-8"))
               manifest_ids={item["id"] for item in manifest["assets"]}
               missing=sorted({scene["shot"] for scene in config["scenes"] if scene["kind"]=="ai"}-manifest_ids)
