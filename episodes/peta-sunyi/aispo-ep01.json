@@ -1,0 +1,107 @@
+{
+  "episode_id": "aispo-ep01",
+  "title": "AISPO — Koin di Jendela",
+  "format": {
+    "type": "youtube_shorts",
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_seconds": "95-110"
+  },
+  "visual_style": "cinematic_photorealistic_3d",
+  "speaker_voices": {
+    "NARATOR": "id-ID-ArdiNeural"
+  },
+  "editorial_status": "review_render_ready_pending_asset_validation",
+  "sources": [
+    {
+      "name": "Kesaksian Vira dalam podcast RJL 5",
+      "supports": "Alur pengalaman yang diceritakan Vira; seluruh kejadian paranormal diposisikan sebagai kesaksian narasumber, bukan fakta yang diverifikasi independen.",
+      "status": "published_testimony_not_independently_verified"
+    }
+  ],
+  "editorial_notes": [
+    "Gunakan frasa atribusi seperti 'menurut cerita Vira' atau 'Vira mengaku' untuk pengalaman paranormal.",
+    "Cerita warga tentang pohon besar dan suara kereta/kuda di Gunung Tedek harus tetap disebut sebagai cerita yang disampaikan Vira, bukan fakta terverifikasi.",
+    "Jangan mengklaim rekaman CCTV atau cerita ini telah ditonton belasan juta orang tanpa verifikasi sumber dan konteks.",
+    "Visual AI adalah rekonstruksi, bukan dokumentasi kejadian asli.",
+    "Jangan menambahkan penampakan, dialog, atau kejadian baru di luar alur kesaksian.",
+    "Jangan menampilkan kekerasan grafis atau mengeksploitasi karakter anak."
+  ],
+  "map": {
+    "coordinates": {
+      "lat": -6.99,
+      "lon": 110.42
+    },
+    "title": "SEMARANG",
+    "subtitle": "JAWA TENGAH • LOKASI CERITA",
+    "pin_label": "SEMARANG",
+    "footer": "PETA LOKASI • JAWA TENGAH"
+  },
+  "fact": {
+    "heading": "CATATAN SUMBER CERITA",
+    "lines": [
+      "Berdasarkan pengakuan Vira di podcast RJL 5",
+      "Kisah paranormal belum terverifikasi independen",
+      "Visual dalam video merupakan rekonstruksi AI"
+    ],
+    "highlight": "KESAKSIAN • BUKAN BUKTI"
+  },
+  "end": {
+    "title": "KOIN DI JENDELA",
+    "subtitle": "AISPO • EPISODE 01",
+    "cta": "LANJUT KE KISAH BERIKUTNYA"
+  },
+  "scenes": [
+    {
+      "shot": "01A",
+      "title": "MALAM-MALAM YANG BERUBAH",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Menurut pengakuan Vira dalam podcast RJL 5, gangguan itu mulai menghantui kehidupannya ketika ia tinggal bersama keluarga suaminya di sebuah rumah di Semarang. Saat itu, Vira sedang mengandung. Dan ada satu kejadian yang terus ia ingat: suara ketukan kecil dari arah jendela."
+    },
+    {
+      "shot": "02A",
+      "title": "KOIN DI JENDELA",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Vira bercerita, setiap suaminya bekerja malam, terdengar bunyi seperti koin mengetuk jendela kamar. Ketukannya muncul berulang kali. Namun ketika suaminya pulang, suara itu berhenti. Seolah-olah sesuatu hanya datang saat Vira sendirian."
+    },
+    {
+      "shot": "03A",
+      "title": "KAMAR YANG LAMA KOSONG",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Suatu malam, karena kesal, Vira memilih tidur di kamar kosong yang sudah lama tidak digunakan. Suaminya menyusul. Menurut cerita Vira, tangisnya tiba-tiba berubah menjadi tawa yang terdengar tidak wajar. Suaminya terbangun dan memanggil anggota keluarga lain."
+    },
+    {
+      "shot": "04A",
+      "title": "SESUATU DALAM SEGELAS AIR",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Ibu mertuanya kemudian membacakan Ayat Kursi di dekat segelas air, lalu meminta Vira meminumnya. Dalam kesaksian Vira, setelah itu tawanya berhenti. Keluarga mereka semakin merasa ada sesuatu yang tidak beres dengan rumah tersebut."
+    },
+    {
+      "shot": "05A",
+      "title": "CERITA DARI GUNUNG TEDEK",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Vira juga mengisahkan cerita yang ia dengar dari warga tentang sebuah pohon besar di kawasan Gunung Tedek. Konon, ketika pohon itu hendak ditebang, orang-orang yang mencoba melakukannya jatuh sakit. Ada pula cerita tentang suara kereta, derap kuda, dan gamelan yang terdengar pada tengah malam."
+    },
+    {
+      "shot": "06A",
+      "title": "SOSOK DI BALIK VENTILASI",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Namun pengalaman yang paling membekas terjadi saat Vira sedang hamil tua. Ia mengaku melihat sosok hitam yang sangat tinggi mengintip dari ventilasi pintu kamar. Warga setempat, menurut cerita yang ia sampaikan, menyebut sosok itu dengan nama Londo Ireng."
+    },
+    {
+      "shot": "07A",
+      "title": "DIA ADA DI DEKAT KAMAR",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Vira hanya bisa terpaku menatap pintu itu. Inilah pengalaman yang ia ceritakan sebagai bagian dari teror yang dialaminya selama tinggal di rumah tersebut. Apakah semua itu punya penjelasan lain, atau tetap menjadi misteri bagi keluarganya? Kisah ini baru permulaan."
+    }
+  ]
+}
