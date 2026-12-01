@@ -1,5 +1,5 @@
 name: Validate Peta Sunyi episode package
-# Keep the validation workflow in sync with the package's explicit scene-count rules.
+# Keep validation rules aligned with episode-specific scene counts and legacy manifest locations.
 
 on:
   pull_request:
@@ -33,13 +33,18 @@ jobs:
           for config_path in pathlib.Path("episodes/peta-sunyi").glob("*.json"):
               config=json.loads(config_path.read_text(encoding="utf-8"))
               slug=config["episode_id"]
-              manifest_path=pathlib.Path("assets/peta-sunyi")/slug/"asset-manifest.json"
+              if slug == "taman-festival-studio-3d-ep06":
+                  manifest_path=pathlib.Path("episodes/peta-sunyi/taman-festival-ep06/assets/asset-manifest.json")
+              elif slug == "peta-sunyi-gunung-ciremai-part01":
+                  manifest_path=pathlib.Path("assets/peta-sunyi/gunung-ciremai-part01/asset-manifest.json")
+              else:
+                  manifest_path=pathlib.Path("assets/peta-sunyi")/slug/"asset-manifest.json"
               manifest=json.loads(manifest_path.read_text(encoding="utf-8"))
               manifest_ids={item["id"] for item in manifest["assets"]}
-              missing=sorted({scene["shot"] for scene in config["scenes"] if scene["kind"]=="ai"}-manifest_ids)
+              missing=sorted({scene["shot"] for scene in config["scenes"] if scene.get("kind", "ai")=="ai"}-manifest_ids)
               if missing:
                   raise SystemExit(f"{slug}: missing AI asset IDs: {missing}")
-              expected = 5 if slug == "teaser-lembang-camping" else (4 if slug == "gunung-ciremai-part02" else (8 if slug == "penjara-banceuy-bandung" else 9))
+              expected = 10 if slug == "long-horror-lembang-camping" else (5 if slug == "teaser-lembang-camping" else (4 if slug in {"peta-sunyi-gunung-ciremai-part01", "gunung-ciremai-part02", "gunung-ciremai-part03"} else (8 if slug in {"penjara-banceuy-bandung", "observatorium-bosscha-lembang"} else 9)))
               if len(config["scenes"]) != expected:
                   raise SystemExit(f"{slug}: expected {expected} scenes, got {len(config['scenes'])}")
               print(f"EPISODE_CONFIG_OK={slug}; scenes={len(config['scenes'])}; assets={len(manifest_ids)}")
