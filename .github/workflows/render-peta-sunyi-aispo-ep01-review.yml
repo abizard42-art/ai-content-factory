@@ -1,0 +1,69 @@
+name: Render Peta Sunyi AISPO Episode 01 Review
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          python -m pip install --upgrade pip
+          python -m pip install pillow edge-tts
+
+      - name: Validate and stage AISPO visual assets
+        run: |
+          set -euo pipefail
+          mkdir -p work/assets output
+          src="assets/peta-sunyi/aispo-ep01/assets"
+          declare -A files=(
+            [01A]="01-vira-hamil.png.png"
+            [02A]="02-koin-jendela.png.png"
+            [03A]="03-kamar-kosong.png.png"
+            [04A]="04-ayat-kursi.png.png"
+            [05A]="05-gunung-tedek.png.png"
+            [06A]="06-londo-ireng.png.png"
+            [07A]="07-penutup.png.png"
+          )
+          for shot in "${!files[@]}"; do
+            input="$src/${files[$shot]}"
+            test -s "$input" || { echo "ERROR: Aset tidak ditemukan: $input"; exit 1; }
+            cp "$input" "work/assets/peta-sunyi-$shot.jpg"
+            echo "ASSET_OK=$input"
+          done
+          python - <<'PY'
+          from PIL import Image
+          from pathlib import Path
+          for p in sorted(Path("work/assets").glob("peta-sunyi-*.jpg")):
+              with Image.open(p) as im:
+                  im.verify()
+              print(f"IMAGE_VALID={p}")
+          PY
+
+      - name: Validate renderer and render 9:16 review video
+        env:
+          EPISODE_CONFIG: episodes/peta-sunyi/aispo-ep01.json
+          TTS_VOICE: id-ID-ArdiNeural
+        run: |
+          set -euo pipefail
+          python -m py_compile scripts/peta-sunyi/render_episode.py
+          python scripts/peta-sunyi/render_episode.py
+          test -s output/aispo-ep01-review.mp4
+          ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 output/aispo-ep01-review.mp4
+
+      - name: Upload review MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: peta-sunyi-aispo-ep01-review
+          path: output/aispo-ep01-review.mp4
+          if-no-files-found: error
+          retention-days: 7
