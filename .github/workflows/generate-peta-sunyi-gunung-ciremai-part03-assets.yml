@@ -1,0 +1,62 @@
+name: Generate Peta Sunyi Gunung Ciremai Shorts Part 3 assets
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate four hyperrealistic portrait horror images
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: |
+          set -euo pipefail
+          for name in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID SUPABASE_URL SUPABASE_SECRET_KEY; do
+            [ -n "${!name:-}" ] || { echo "ERROR: GitHub Secret $name belum diisi."; exit 1; }
+          done
+          manifest="assets/peta-sunyi/gunung-ciremai-part03/asset-manifest.json"
+          test -s "$manifest"
+          mkdir -p output/peta-sunyi
+          while IFS= read -r asset; do
+            id="$(printf '%s' "$asset" | jq -r '.id')"
+            prompt="$(printf '%s' "$asset" | jq -r '.prompt')"
+            echo "GENERATING=gunung-ciremai-part03/$id"
+            request="$(jq -n --arg prompt "$prompt" '{prompt:$prompt,steps:4}')"
+            response="output/peta-sunyi/response-$id.json"
+            status="$(curl --silent --show-error --output "$response" --write-out "%{http_code}" \
+              "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell" \
+              -X POST -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" -H "Content-Type: application/json" -d "$request" || true)"
+            if [ "$status" != "200" ]; then
+              echo "ERROR: Cloudflare HTTP $status untuk $id."
+              cat "$response"
+              exit 1
+            fi
+            image_base64="$(jq -r '.result.image // .image // empty' "$response")"
+            [ -n "$image_base64" ] || { echo "ERROR: Respons tidak berisi gambar untuk $id."; exit 1; }
+            image_file="peta-sunyi-$id.jpg"
+            printf '%s' "$image_base64" | base64 --decode > "output/peta-sunyi/$image_file"
+            test -s "output/peta-sunyi/$image_file"
+            object_path="peta-sunyi/gunung-ciremai-part03/$image_file"
+            curl --fail-with-body --silent --show-error -X POST \
+              "${SUPABASE_URL}/storage/v1/object/visual-assets/$object_path" \
+              -H "apikey: ${SUPABASE_SECRET_KEY}" -H "Authorization: Bearer ${SUPABASE_SECRET_KEY}" \
+              -H "Content-Type: image/jpeg" -H "x-upsert: true" --data-binary @"output/peta-sunyi/$image_file" >/dev/null
+            echo "SUPABASE_ASSET_OK=visual-assets/$object_path"
+          done < <(jq -c '.assets[]' "$manifest")
+          echo "ASSETS_GENERATED=4"
+          echo "NO_RENDER_OR_PUBLISH=true"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: peta-sunyi-gunung-ciremai-part03-visual-assets
+          path: output/peta-sunyi/
+          if-no-files-found: error
+          retention-days: 7
