@@ -1,0 +1,56 @@
+{
+  "episode_id": "aispo-ep01",
+  "title": "AISPO — Koin di Jendela",
+  "format": "vertical_9:16",
+  "visual_style": "cinematic photorealistic 3D horror reconstruction",
+  "notes": [
+    "Seluruh visual merupakan rekonstruksi AI berdasarkan kesaksian Vira dalam podcast RJL 5, bukan dokumentasi kejadian asli.",
+    "Pertahankan konsistensi karakter Vira dan lingkungan rumah berdasarkan gambar referensi yang disiapkan.",
+    "Tidak menambahkan kejadian paranormal baru di luar alur kesaksian.",
+    "Gaya visual realistis sinematik; tanpa pencil, sketch, anime, gore, teks, atau watermark."
+  ],
+  "assets": [
+    {
+      "id": "01A",
+      "scene": 1,
+      "title": "Vira hamil di ruang keluarga",
+      "file": "assets/01-vira-hamil.png.png"
+    },
+    {
+      "id": "02A",
+      "scene": 2,
+      "title": "Ketukan koin di jendela",
+      "file": "assets/02-koin-jendela.png.png"
+    },
+    {
+      "id": "03A",
+      "scene": 3,
+      "title": "Kamar kosong yang lama tidak digunakan",
+      "file": "assets/03-kamar-kosong.png.png"
+    },
+    {
+      "id": "04A",
+      "scene": 4,
+      "title": "Ibu mertua membacakan Ayat Kursi",
+      "file": "assets/04-ayat-kursi.png.png"
+    },
+    {
+      "id": "05A",
+      "scene": 5,
+      "title": "Pohon besar dan cerita Gunung Tedek",
+      "file": "assets/05-gunung-tedek.png.png"
+    },
+    {
+      "id": "06A",
+      "scene": 6,
+      "title": "Sosok di balik ventilasi",
+      "file": "assets/06-londo-ireng.png.png"
+    },
+    {
+      "id": "07A",
+      "scene": 7,
+      "title": "Reaksi Vira setelah melihat sosok",
+      "file": "assets/07-penutup.png.png"
+    }
+  ]
+}
