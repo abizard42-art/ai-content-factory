@@ -63,10 +63,10 @@ def make_map(path):
     """Render an episode-specific street map from OpenStreetMap road geometry."""
     cfg = CONFIG.get("map", {})
     query = cfg.get("query", "")
-    if not query:
-        raise RuntimeError("Episode config is missing map.query")
-    headers = {"User-Agent": "PetaSunyiReviewRenderer/2.0 (documentary video map)"}
     coordinates = cfg.get("coordinates")
+    if not query and not coordinates:
+        raise RuntimeError("Episode config needs map.query or map.coordinates")
+    headers = {"User-Agent": "PetaSunyiReviewRenderer/2.0 (documentary video map)"}
     if coordinates:
         lat, lon = float(coordinates["lat"]), float(coordinates["lon"])
         print(f"MAP_COORDINATES_OK={lat},{lon}", flush=True)
