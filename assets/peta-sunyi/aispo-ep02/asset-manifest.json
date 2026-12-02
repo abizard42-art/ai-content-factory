@@ -1,0 +1,68 @@
+{
+  "episode_id": "aispo-ep02",
+  "title": "AISPO — Bayi Tulang Wangi",
+  "format": "vertical_9:16",
+  "visual_style": "cinematic photorealistic 3D horror reconstruction",
+  "reference_assets": [
+    "assets/peta-sunyi/aispo/characters/vira-reference.png.png",
+    "assets/peta-sunyi/aispo/characters/fara-reference.png.png",
+    "assets/peta-sunyi/aispo/environment/house-reference.png.png"
+  ],
+  "notes": [
+    "Pertahankan desain karakter Vira dan Fara serta lingkungan rumah dari lembar referensi AISPO yang sudah ada.",
+    "Prompt di bawah mengulang ciri visual karakter untuk membantu konsistensi; generator FLUX Schnell yang digunakan di workflow ini tidak mengirimkan file referensi sebagai input image conditioning.",
+    "Seluruh visual merupakan rekonstruksi AI berdasarkan kesaksian Vira dalam podcast RJL 5, bukan dokumentasi kejadian asli.",
+    "Tidak ada gore atau visual eksplisit yang melukai anak; tanpa teks dan watermark."
+  ],
+  "assets": [
+    {
+      "id": "01A",
+      "scene": 1,
+      "title": "Jam sepuluh malam dan bayi menangis",
+      "file": "assets/01A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, Indonesian suburban family home in Semarang, tropical night, desaturated teal and grey palette, heavy subtle film grain, low-key lighting. A wall clock clearly points to 10:00 PM above a baby crib, a small mobile slowly turning, dim bedside lamp, tense quiet nursery, realistic Indonesian home details, no visible ghost, no text, no watermark."
+    },
+    {
+      "id": "02A",
+      "scene": 2,
+      "title": "Kepulangan dari rumah sakit",
+      "file": "assets/02A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, Indonesian hospital corridor at dusk, orange evening light fading through glass, a nurse gently wheeling a bassinet beside an exhausted Indonesian woman late 20s with shoulder-length black hair and simple batik-print home dress, her husband beside her, maintain the established Vira character design from AISPO reference sheet, subtle unsettling shadow only in a distant reflection, respectful non-graphic medical scene, no text, no watermark."
+    },
+    {
+      "id": "03A",
+      "scene": 3,
+      "title": "Fara menangis dan keluarga kelelahan",
+      "file": "assets/03A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, same AISPO Indonesian house and bedroom, maintain Fara as the same fictional Indonesian toddler from the AISPO reference sheet, short bob hair and pastel pajamas, shown safely lying in a crib with eyes open looking toward the ceiling, no tears or injury, exhausted Vira with shoulder-length black hair and batik-print home dress gently rocking beside the crib, intimate low-key teal lighting, no text, no watermark."
+    },
+    {
+      "id": "04A",
+      "scene": 4,
+      "title": "Sosok nenek di balik tirai",
+      "file": "assets/04A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, same Indonesian house bedroom at midnight, close view of rain-streaked window and thin curtain, outside the glass a distant hunched elderly female silhouette with long grey hair and a cane barely visible in darkness, faint condensation on glass, ominous but restrained, desaturated teal grey palette, realistic handheld-camera feeling, no gore, no text, no watermark."
+    },
+    {
+      "id": "05A",
+      "scene": 5,
+      "title": "Ustaz berhenti di depan pintu",
+      "file": "assets/05A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, entrance of the same Indonesian suburban house at night, Indonesian male religious teacher in simple white koko shirt and black peci pauses at the threshold with a concerned expression, Vira stands behind him, in the dark yard beyond the gate several vague indistinct shadows gather far in the background, no identifiable monsters, respectful portrayal, deep shadows, no text, no watermark."
+    },
+    {
+      "id": "06A",
+      "scene": 6,
+      "title": "Kelapa muda dan sungai malam",
+      "file": "assets/06A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, close-up of a fresh green young coconut resting on a prayer mat inside a modest Indonesian home, hands of an adult praying nearby, then visual atmosphere suggesting a dark slow-moving river at night with the coconut near the water, moonlit ripples, solemn spiritual mood, no supernatural claim presented as fact, no text, no watermark."
+    },
+    {
+      "id": "07A",
+      "scene": 7,
+      "title": "Banyak bayangan kembali ke jendela",
+      "file": "assets/07A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, return to the exact same AISPO bedroom window at night, rain on glass, many faint indistinct human-like silhouettes standing far outside in the yard, several vague hand shapes near but not violently striking the glass, curtain moving slightly, camera pulled back to reveal the dark house interior, chilling cliffhanger, no child in danger, no gore, no text, no watermark."
+    }
+  ]
+}

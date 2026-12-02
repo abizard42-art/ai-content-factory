@@ -1,0 +1,107 @@
+{
+  "episode_id": "aispo-ep02",
+  "title": "AISPO — Bayi Tulang Wangi",
+  "format": {
+    "type": "youtube_shorts",
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_seconds": "95-110"
+  },
+  "visual_style": "cinematic_photorealistic_3d",
+  "speaker_voices": {
+    "NARATOR": "id-ID-ArdiNeural"
+  },
+  "editorial_status": "review_render_ready_pending_asset_generation",
+  "sources": [
+    {
+      "name": "Kesaksian Vira dalam podcast RJL 5",
+      "supports": "Pengalaman Vira setelah kelahiran Fara sebagaimana diceritakan dalam naskah seri AISPO; kejadian paranormal merupakan klaim narasumber, bukan fakta yang diverifikasi independen.",
+      "status": "published_testimony_not_independently_verified"
+    }
+  ],
+  "editorial_notes": [
+    "Gunakan atribusi seperti 'menurut Vira' atau 'dalam kesaksiannya' untuk pengalaman paranormal.",
+    "Visual AI adalah rekonstruksi, bukan dokumentasi kejadian asli.",
+    "Gunakan karakter referensi Vira, Fara, dan rumah yang sudah tersimpan di assets/peta-sunyi/aispo/; jangan mendesain ulang karakter.",
+    "Karakter Fara adalah rekonstruksi fiktif; jangan menampilkan eksploitasi atau kekerasan grafis terhadap anak.",
+    "Jangan menambahkan kejadian paranormal, dialog, atau detail medis di luar naskah sumber.",
+    "Jangan menyajikan klaim 'tulang wangi' sebagai fakta medis atau ilmiah."
+  ],
+  "map": {
+    "coordinates": {
+      "lat": -6.99,
+      "lon": 110.42
+    },
+    "title": "SEMARANG",
+    "subtitle": "JAWA TENGAH • LOKASI CERITA",
+    "pin_label": "SEMARANG",
+    "footer": "PETA LOKASI • JAWA TENGAH"
+  },
+  "fact": {
+    "heading": "CATATAN SUMBER CERITA",
+    "lines": [
+      "Berdasarkan pengakuan Vira di podcast RJL 5",
+      "Kisah paranormal belum terverifikasi independen",
+      "Visual dalam video merupakan rekonstruksi AI"
+    ],
+    "highlight": "KESAKSIAN • BUKAN BUKTI"
+  },
+  "end": {
+    "title": "BAYI TULANG WANGI",
+    "subtitle": "AISPO • EPISODE 02",
+    "cta": "LANJUT KE KISAH BERIKUTNYA"
+  },
+  "scenes": [
+    {
+      "shot": "01A",
+      "title": "SETIAP JAM SEPULUH MALAM",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Dokter bilang bayinya sehat. Tapi sejak hari pertama pulang dari rumah sakit, ada sesuatu yang aneh. Setiap malam, tepat pukul sepuluh… bayi itu menangis. Bukan sehari dua hari. Tapi berbulan-bulan."
+    },
+    {
+      "shot": "02A",
+      "title": "PULANG DARI RUMAH SAKIT",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Fara lahir lewat operasi caesar, menjelang magrib. Vira sendiri mengalami pendarahan hebat saat persalinan. Mereka berhasil melewati semuanya. Tapi menurut Vira, sejak hari itu, kehidupan mereka tidak pernah benar-benar tenang."
+    },
+    {
+      "shot": "03A",
+      "title": "TANGISAN TANPA AIR MATA",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Setiap pukul sepuluh malam sampai subuh, Fara menangis tanpa air mata. Matanya terbuka lebar, menatap langit-langit. Digendong tidak berhenti. Disusui tidak berhasil. Keluarga sampai harus bergantian menjaga… satu jam demi satu jam."
+    },
+    {
+      "shot": "04A",
+      "title": "NAPAS DI BALIK JENDELA",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Tapi tangisan itu bukan satu-satunya gangguan. Setiap tengah malam, terdengar napas berat dari depan jendela. Seperti napas seorang nenek tua. Lalu disusul suara… sret… sret… seperti seseorang sedang menyapu di luar rumah."
+    },
+    {
+      "shot": "05A",
+      "title": "BAYI TULANG WANGI",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Vira akhirnya memanggil seorang ustaz. Namun saat tiba di depan pintu, ustaz itu justru berhenti. Katanya, suasana di luar rumah terasa sangat berat. Menurut cerita yang disampaikan Vira, Fara disebut memiliki tulang wangi… sesuatu yang konon menarik perhatian makhluk tak kasat mata."
+    },
+    {
+      "shot": "06A",
+      "title": "KELAPA MUDA DI SUNGAI",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Kemudian dilakukan rukiah dan apa yang disebut sebagai pagar gaib. Makhluk-makhluk itu konon dimasukkan ke dalam kelapa muda, lalu dibuang ke sungai. Setelah itu, rumah kembali tenang. Untuk beberapa hari."
+    },
+    {
+      "shot": "07A",
+      "title": "MEREKA KEMBALI",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Enam atau tujuh hari kemudian… suara napas itu kembali. Kali ini, menurut sang ustaz, pagar gaibnya sudah jebol. Dan sesuatu yang datang ke rumah itu… jumlahnya jauh lebih banyak."
+    }
+  ]
+}
