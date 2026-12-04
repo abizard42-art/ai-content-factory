@@ -1,0 +1,78 @@
+name: Generate Peta Sunyi AISPO Episode 04 Assets
+
+on:
+  workflow_dispatch:
+    inputs:
+      shot_ids:
+        description: "Shot IDs dipisahkan koma; ALL untuk semua 7 scene"
+        required: true
+        default: "ALL"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate AISPO EP04 visuals with Cloudflare FLUX
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          SHOT_IDS: ${{ inputs.shot_ids }}
+        run: |
+          set -euo pipefail
+          for name in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID; do
+            [ -n "${!name:-}" ] || { echo "ERROR: GitHub Secret $name belum diisi."; exit 1; }
+          done
+          manifest="assets/peta-sunyi/aispo-ep04/asset-manifest.json"
+          mkdir -p assets/peta-sunyi/aispo-ep04/assets
+          if [ "$SHOT_IDS" = "ALL" ]; then
+            mapfile -t requested_ids < <(jq -r '.assets[].id' "$manifest")
+          else
+            IFS=',' read -ra requested_ids <<< "$SHOT_IDS"
+          fi
+          for raw_id in "${requested_ids[@]}"; do
+            id="$(printf '%s' "$raw_id" | tr -d '[:space:]')"
+            [ -n "$id" ] || continue
+            item="$(jq -c --arg id "$id" '.assets[] | select(.id==$id)' "$manifest")"
+            [ -n "$item" ] || { echo "ERROR: Shot $id tidak ada di manifest."; exit 1; }
+            prompt="$(printf '%s' "$item" | jq -r '.prompt')"
+            echo "GENERATING=aispo-ep04/$id"
+            request="$(jq -n --arg prompt "$prompt" '{prompt:$prompt,steps:4}')"
+            status="$(curl --silent --show-error --output "/tmp/response-$id.json" --write-out "%{http_code}" \
+              "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/ai/run/@cf/black-forest-labs/flux-1-schnell" \
+              -X POST -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" -H "Content-Type: application/json" -d "$request" || true)"
+            if [ "$status" != "200" ]; then
+              echo "ERROR: Cloudflare HTTP $status untuk $id."
+              cat "/tmp/response-$id.json"
+              exit 1
+            fi
+            image_base64="$(jq -r '.result.image // .image // empty' "/tmp/response-$id.json")"
+            [ -n "$image_base64" ] || { echo "ERROR: Respons tidak berisi gambar untuk $id."; exit 1; }
+            target="assets/peta-sunyi/aispo-ep04/assets/$id.jpg"
+            printf '%s' "$image_base64" | base64 --decode > "$target"
+            test -s "$target"
+            echo "ASSET_OK=$target"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/peta-sunyi/aispo-ep04/assets
+          if git diff --cached --quiet; then
+            echo "No generated asset changes to commit."
+          else
+            git commit -m "Add generated AISPO EP04 visual assets"
+            git push
+          fi
+          echo "ASSETS_GENERATED_AND_COMMITTED=true"
+          echo "REVIEW_RENDER_ONLY=true"
+      - name: Upload generated image backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: peta-sunyi-aispo-ep04-assets
+          path: assets/peta-sunyi/aispo-ep04/assets/*.jpg
+          if-no-files-found: error
+          retention-days: 7
