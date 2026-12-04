@@ -1,0 +1,108 @@
+{
+  "episode_id": "aispo-ep04",
+  "title": "AISPO — Papa yang Bukan Papa",
+  "format": {
+    "type": "youtube_shorts",
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_seconds": "95-110"
+  },
+  "visual_style": "cinematic_photorealistic_3d",
+  "speaker_voices": {
+    "NARATOR": "id-ID-ArdiNeural"
+  },
+  "editorial_status": "review_render_ready_pending_asset_generation",
+  "sources": [
+    {
+      "name": "Kesaksian Vira dalam podcast RJL 5",
+      "supports": "Cerita Vira tentang sosok yang menyerupai anggota keluarga dan penampakan lain sebagaimana tercantum dalam naskah seri AISPO.",
+      "status": "published_testimony_not_independently_verified"
+    }
+  ],
+  "editorial_notes": [
+    "Semua kejadian paranormal merupakan klaim atau kesaksian narasumber, bukan fakta yang diverifikasi independen.",
+    "Visual AI adalah rekonstruksi, bukan dokumentasi kejadian asli.",
+    "Gunakan atribusi seperti 'menurut Vira', 'dalam kesaksiannya', atau 'orang kampung menyebut'.",
+    "Jangan menyatakan Londo Ireng sebagai identitas yang terbukti; sebut sebagai nama yang digunakan warga menurut cerita.",
+    "Fara digambarkan sebagai balita sekitar dua tahun pada scene 03–05; gunakan karakter ilustratif/semi-realistis, bukan wajah anak asli.",
+    "Transformasi sosok palsu dibuat menyeramkan tetapi non-grafis; hindari darah berlebihan.",
+    "Jangan menambah dialog atau kejadian di luar naskah sumber."
+  ],
+  "map": {
+    "coordinates": {
+      "lat": -6.99,
+      "lon": 110.42
+    },
+    "title": "SEMARANG",
+    "subtitle": "JAWA TENGAH • LOKASI CERITA",
+    "pin_label": "SEMARANG",
+    "footer": "PETA LOKASI • JAWA TENGAH"
+  },
+  "fact": {
+    "heading": "CATATAN SUMBER CERITA",
+    "lines": [
+      "Berdasarkan pengakuan Vira di podcast RJL 5",
+      "Kisah paranormal belum terverifikasi independen",
+      "Visual dalam video merupakan rekonstruksi AI"
+    ],
+    "highlight": "KESAKSIAN • BUKAN BUKTI"
+  },
+  "end": {
+    "title": "PAPA YANG BUKAN PAPA",
+    "subtitle": "AISPO • EPISODE 04",
+    "cta": "LANJUT KE KISAH BERIKUTNYA"
+  },
+  "scenes": [
+    {
+      "shot": "01A",
+      "title": "DUA IBU MERTUA",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Vira melihat ibu mertuanya sedang berwudu di mushola. Tapi saat menoleh ke garasi… sosok yang sama berdiri di sana. Diam. Menatap. Dua sosok serupa, di dua tempat berbeda."
+    },
+    {
+      "shot": "02A",
+      "title": "PENIRU WAJAH",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Menurut cerita warga, sosok itu disebut Londo Ireng, semacam gendruwo yang bisa meniru manusia. Konon, ia pernah menyamar menjadi menantu tetangga, bahkan terlihat memasak telur di dapur saat perempuan itu sebenarnya sedang bekerja."
+    },
+    {
+      "shot": "03A",
+      "title": "FARA MELIHAT PAPANYA",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Lalu suatu hari Fara berseru gembira, 'Ma, ada Papa!' Ia tertawa dan mengajak sosok di pintu itu bercanda. Padahal… menurut Vira, papanya sedang dinas luar kota."
+    },
+    {
+      "shot": "04A",
+      "title": "WAJAH ITU BERUBAH",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Vira mengingatkan Fara, 'Papa sedang kerja.' Seketika, sosok yang menyerupai ayahnya itu berubah. Wajahnya menjadi mengerikan, bertanduk dan bertaring. Fara menjerit lalu berlari bersembunyi."
+    },
+    {
+      "shot": "05A",
+      "title": "PAPA ADA DI DUA TEMPAT",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Di lain waktu, Vira sedang merebus mi di dapur. Fara masuk ke kamar kosong dan memanggil, 'Papa.' Vira terdiam. Karena sosok yang disebut Papa itu… seolah berada di dapur dan kamar pada saat yang sama."
+    },
+    {
+      "shot": "06A",
+      "title": "SOSOK DI BAWAH TANGGA",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Fara juga pernah melihat sosok lain di bawah tangga dapur. Menurut Vira, bentuknya seperti nenek sihir: bungkuk, bertongkat, dengan rambut panjang menutupi wajah. Keponakan Vira pun pernah melihat sosok serupa di ujung gang dekat jurang."
+    },
+    {
+      "shot": "07A",
+      "title": "NAPAS DI KAMAR",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Kakak ipar Vira awalnya tak percaya. Tapi setelah menemaninya tidur, ia terbangun pucat. 'Benar katamu, Vir. Aku dengar napas nenek-nenek itu.' Bahkan keluarga berpesan: lampu kamar belakang garasi harus menyala dari magrib sampai pagi. Lalu siapa yang sebenarnya tinggal di sana?"
+    }
+  ]
+}
