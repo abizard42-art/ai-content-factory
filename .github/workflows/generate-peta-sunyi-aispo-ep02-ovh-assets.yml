@@ -1,0 +1,95 @@
+name: Generate Peta Sunyi AISPO EP02 Assets (OVHcloud public SDXL)
+
+on:
+  workflow_dispatch:
+    inputs:
+      shot_ids:
+        description: "Shot IDs dipisahkan koma; ALL untuk semua 7 scene"
+        required: true
+        default: "ALL"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install image processing dependency
+        run: python -m pip install --disable-pip-version-check Pillow
+      - name: Generate visuals with OVHcloud public SDXL endpoint
+        env:
+          SHOT_IDS: ${{ inputs.shot_ids }}
+        run: |
+          set -euo pipefail
+          manifest="assets/peta-sunyi/aispo-ep02/asset-manifest.json"
+          mkdir -p assets/peta-sunyi/aispo-ep02/assets
+          python - <<'PY'
+          import json, os, pathlib, subprocess, time
+          from PIL import Image
+
+          manifest = json.loads(pathlib.Path("assets/peta-sunyi/aispo-ep02/asset-manifest.json").read_text())
+          requested = os.environ["SHOT_IDS"]
+          ids = [x["id"] for x in manifest["assets"]] if requested == "ALL" else [x.strip() for x in requested.split(",") if x.strip()]
+          by_id = {x["id"]: x for x in manifest["assets"]}
+          out_dir = pathlib.Path("assets/peta-sunyi/aispo-ep02/assets")
+          endpoint = "https://stable-diffusion-xl.endpoints.kepler.ai.cloud.ovh.net/api/text2image"
+
+          for index, shot_id in enumerate(ids):
+              if shot_id not in by_id:
+                  raise SystemExit(f"ERROR: Shot {shot_id} tidak ada di manifest")
+              prompt = by_id[shot_id]["prompt"] + " Portrait-oriented composition, keep the main subject and important visual details centered in the middle vertical crop, cinematic photorealism, detailed realistic textures."
+              payload = json.dumps({"prompt": prompt, "negative_prompt": "text, watermark, logo, blurry, low quality, deformed anatomy, extra limbs, graphic injury, gore"})
+              tmp = pathlib.Path(f"/tmp/aispo-{shot_id}.jpg")
+              print(f"GENERATING=aispo-ep02/{shot_id}", flush=True)
+              result = subprocess.run(["curl", "--silent", "--show-error", "--location", "--retry", "2", "--retry-delay", "20", "--retry-all-errors", "--max-time", "600", "-X", "POST", endpoint, "-H", "accept: application/octet-stream", "-H", "Content-Type: application/json", "-d", payload, "-o", str(tmp), "-w", "%{http_code}"], capture_output=True, text=True)
+              status = result.stdout.strip()
+              if result.returncode != 0 or status != "200":
+                  body = tmp.read_bytes()[:1200] if tmp.exists() else b""
+                  raise SystemExit(f"ERROR: OVHcloud HTTP {status or result.returncode} untuk {shot_id}. {body.decode('utf-8', errors='replace')}")
+              try:
+                  with Image.open(tmp) as source:
+                      image = source.convert("RGB")
+                      width, height = image.size
+                      ratio = 9 / 16
+                      if width / height > ratio:
+                          new_width = int(height * ratio)
+                          left = (width - new_width) // 2
+                          image = image.crop((left, 0, left + new_width, height))
+                      else:
+                          new_height = int(width / ratio)
+                          top = max(0, (height - new_height) // 2)
+                          image = image.crop((0, top, width, top + new_height))
+                      image = image.resize((1080, 1920), Image.Resampling.LANCZOS)
+                      target = out_dir / f"{shot_id}.jpg"
+                      image.save(target, "JPEG", quality=94, optimize=True)
+              except Exception as exc:
+                  raise SystemExit(f"ERROR: Response bukan gambar valid untuk {shot_id}: {exc}")
+              if not target.exists() or target.stat().st_size < 10000:
+                  raise SystemExit(f"ERROR: Hasil gambar terlalu kecil untuk {shot_id}")
+              print(f"ASSET_OK={target}; size={target.stat().st_size}", flush=True)
+              if index < len(ids) - 1:
+                  print("RATE_LIMIT_GUARD=40s", flush=True)
+                  time.sleep(40)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/peta-sunyi/aispo-ep02/assets
+          if git diff --cached --quiet; then
+            echo "No generated asset changes to commit."
+          else
+            git commit -m "Add OVHcloud-generated AISPO EP02 visual assets"
+            git push
+          fi
+          echo "ASSETS_GENERATED_AND_COMMITTED=true"
+          echo "REVIEW_RENDER_ONLY=true"
+      - name: Upload generated image backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: peta-sunyi-aispo-ep02-ovh-assets
+          path: assets/peta-sunyi/aispo-ep02/assets/*.jpg
+          if-no-files-found: error
+          retention-days: 7
