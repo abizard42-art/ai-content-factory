@@ -1,0 +1,69 @@
+{
+  "episode_id": "aispo-ep03",
+  "title": "AISPO — Rumah yang Bergerak Sendiri",
+  "format": "vertical_9:16",
+  "visual_style": "cinematic photorealistic 3D horror reconstruction",
+  "reference_assets": [
+    "assets/peta-sunyi/aispo/characters/vira-reference.png.png",
+    "assets/peta-sunyi/aispo/characters/fara-reference.png.png",
+    "assets/peta-sunyi/aispo/environment/house-reference.png.png"
+  ],
+  "notes": [
+    "Pertahankan desain karakter Vira dan Fara dari lembar referensi AISPO.",
+    "Adegan awal memakai rumah lama; scene 05 dan seterusnya memakai rumah baru sesuai kronologi Mei 2020.",
+    "Generator FLUX Schnell menerima prompt teks dan tidak memakai file referensi sebagai image conditioning; konsistensi wajah tidak dapat dijamin identik.",
+    "Seluruh visual merupakan rekonstruksi AI berdasarkan kesaksian Vira dalam podcast RJL 5, bukan dokumentasi kejadian asli.",
+    "Hindari visual cedera atau penderitaan anak secara eksplisit; tanpa gore, teks, dan watermark."
+  ],
+  "assets": [
+    {
+      "id": "01A",
+      "scene": 1,
+      "title": "Pintu depan dan pintu kamar terbuka sendiri",
+      "file": "assets/01A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. Interior of the established AISPO two-story Indonesian family house at night, front entrance door slowly swinging inward by itself, deep hallway perspective, a second bedroom door at the far end beginning to open, no visible person, subtle motion blur, eerie realistic atmosphere."
+    },
+    {
+      "id": "02A",
+      "scene": 2,
+      "title": "AC kamar mati sementara Fara tidur",
+      "file": "assets/02A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. Inside the same old AISPO bedroom, close view of a modern white wall-mounted air conditioner as its small green indicator switches off, in the background a fictional Indonesian baby girl Fara about eight months old sleeps safely in a simple crib, short dark hair, pastel pajamas, no threat near the child, cinematic close-up."
+    },
+    {
+      "id": "03A",
+      "scene": 3,
+      "title": "Vira memeriksa rumah yang kosong",
+      "file": "assets/03A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. Fictional Indonesian woman Vira in her late twenties, shoulder-length black hair, simple batik-print home dress, holding a phone flashlight while cautiously checking an empty kitchen doorway in the same old house, several empty doorways receding into darkness, realistic handheld camera perspective, no ghost visible."
+    },
+    {
+      "id": "04A",
+      "scene": 4,
+      "title": "Jendela digebrak dari luar",
+      "file": "assets/04A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. Same old AISPO bedroom, fictional Vira and two adult female relatives huddle safely on the bed, curtains whipping from a violently rattling closed window, one relative holds a traditional lidi broom near the window, frightened faces, outside glass remains dark with no visible attacker, intense cinematic framing, no child in danger."
+    },
+    {
+      "id": "05A",
+      "scene": 5,
+      "title": "Lampu lorong rumah baru terus mati",
+      "file": "assets/05A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. May 2020, a different newer modern Indonesian family house, narrow clean corridor beside a bathroom, ceiling bulb flickering and going dark while a man on a small ladder replaces it, long unsettling shadow on the wall, clear visual contrast from the older house, no visible supernatural figure."
+    },
+    {
+      "id": "06A",
+      "scene": 6,
+      "title": "Fara setelah jatuh dan diperiksa",
+      "file": "assets/06A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. Respectful non-graphic reconstruction inside a modest Indonesian alternative healing room, fictional eight-month-old baby Fara in pastel pajamas safely held by her mother Vira, an older female practitioner gently examining the baby's arm while praying, Vira watches anxiously, no injury visible, no medical equipment or miracle imagery, compassionate realistic scene."
+    },
+    {
+      "id": "07A",
+      "scene": 7,
+      "title": "Fara di kamar mandi dan kamar kosong",
+      "file": "assets/07A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. Late night bathroom in the same newer Indonesian house, fictional baby girl Fara about eight months old sits safely on the dry tiled floor beside a running low faucet, playing with water, seen from a cautious doorway angle; in the deep background the dark spare bedroom door is slightly ajar, an adult motorcycle helmet rests on the floor near the threshold, ominous 3 AM atmosphere, no child danger."
+    }
+  ]
+}

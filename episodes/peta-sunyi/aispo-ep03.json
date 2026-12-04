@@ -1,0 +1,108 @@
+{
+  "episode_id": "aispo-ep03",
+  "title": "AISPO — Rumah yang Bergerak Sendiri",
+  "format": {
+    "type": "youtube_shorts",
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "target_duration_seconds": "95-110"
+  },
+  "visual_style": "cinematic_photorealistic_3d",
+  "speaker_voices": {
+    "NARATOR": "id-ID-ArdiNeural"
+  },
+  "editorial_status": "review_render_ready_pending_asset_generation",
+  "sources": [
+    {
+      "name": "Kesaksian Vira dalam podcast RJL 5",
+      "supports": "Pengalaman Vira setelah gangguan yang diceritakan pada episode sebelumnya, sebagaimana dirangkum dalam naskah seri AISPO; kejadian paranormal merupakan klaim narasumber dan bukan fakta yang diverifikasi independen.",
+      "status": "published_testimony_not_independently_verified"
+    }
+  ],
+  "editorial_notes": [
+    "Gunakan atribusi seperti 'menurut Vira' atau 'dalam kesaksiannya' untuk pengalaman paranormal.",
+    "Visual AI adalah rekonstruksi, bukan dokumentasi kejadian asli.",
+    "Pertahankan karakter Vira dan Fara dari referensi AISPO; rumah pada bagian Mei 2020 adalah rumah baru, bukan rumah lama.",
+    "Fara digambarkan sebagai bayi sekitar delapan bulan pada bagian jatuh dari tempat tidur; hindari visual cedera, patah tulang eksplisit, atau prosedur medis.",
+    "Sebut hasil rontgen sebagai dugaan patah tulang sesuai naskah sumber, bukan diagnosis pasti.",
+    "Pengobatan alternatif dan pemulihan disampaikan sebagai pengalaman yang diklaim Vira, bukan rekomendasi atau bukti medis.",
+    "Jangan menambahkan kejadian paranormal, dialog, atau detail medis di luar naskah sumber."
+  ],
+  "map": {
+    "coordinates": {
+      "lat": -6.99,
+      "lon": 110.42
+    },
+    "title": "SEMARANG",
+    "subtitle": "JAWA TENGAH • LOKASI CERITA",
+    "pin_label": "SEMARANG",
+    "footer": "PETA LOKASI • JAWA TENGAH"
+  },
+  "fact": {
+    "heading": "CATATAN SUMBER CERITA",
+    "lines": [
+      "Berdasarkan pengakuan Vira di podcast RJL 5",
+      "Kisah paranormal belum terverifikasi independen",
+      "Visual dalam video merupakan rekonstruksi AI"
+    ],
+    "highlight": "KESAKSIAN • BUKAN BUKTI"
+  },
+  "end": {
+    "title": "RUMAH YANG BERGERAK SENDIRI",
+    "subtitle": "AISPO • EPISODE 03",
+    "cta": "LANJUT KE KISAH BERIKUTNYA"
+  },
+  "scenes": [
+    {
+      "shot": "01A",
+      "title": "PINTU TERBUKA SENDIRI",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Pintu depan terbuka sendiri. Lalu pintu kamar ibu mertua ikut terbuka. Setelah itu terdengar bunyi dari remote AC… bip. AC kamar mendadak mati. Padahal tak ada yang merasa menekan tombolnya."
+    },
+    {
+      "shot": "02A",
+      "title": "AC MATI TANPA TIMER",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Menurut Vira, AC itu masih baru dan tidak pernah dipasang timer. Sebelumnya ia mendengar seperti ada langkah masuk dari pintu depan, melewati kamar ibu mertuanya… lalu menuju kamar tempat Fara tidur."
+    },
+    {
+      "shot": "03A",
+      "title": "RUMAH KOSONG",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Vira keluar untuk memeriksa. Kamar mertua kosong. Dapur kosong. Kamar mandi juga kosong. Ibu mertuanya ternyata masih mengaji di mushola sebelah. Lalu… siapa yang membuka pintu dan mematikan AC?"
+    },
+    {
+      "shot": "04A",
+      "title": "JENDELA DIGEBRAK",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Vira berlari kembali ke kamar bersama dua keponakannya. Tiba-tiba jendela digebrak keras dari luar. Gorden berguncang. Mereka membaca ayat sambil memukuli jendela dengan sapu lidi, berharap suara itu berhenti."
+    },
+    {
+      "shot": "05A",
+      "title": "RUMAH BARU, TEROR YANG SAMA",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Mei 2020, keluarga Vira pindah ke rumah baru. Mereka berharap semuanya selesai. Tapi lampu lorong dekat kamar mandi terus mati. Diganti baru, mati lagi. Diganti sekali lagi… tetap mati."
+    },
+    {
+      "shot": "06A",
+      "title": "FARA JATUH DARI TEMPAT TIDUR",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Saat berusia delapan bulan, Fara jatuh dari tempat tidur. Menurut Vira, hasil rontgen menunjukkan dugaan patah tulang. Seorang tetangga kemudian membawanya ke pengobatan alternatif. Vira mengaku Fara kembali bisa digerakkan setelah didoakan dan diperiksa."
+    },
+    {
+      "shot": "07A",
+      "title": "JAM TIGA PAGI",
+      "kind": "ai",
+      "speaker": "NARATOR",
+      "text": "Tengah malam, Fara tiba-tiba tak ada di sisi Vira. Ia ditemukan di kamar mandi, bermain keran… padahal belum bisa berjalan. Lalu pukul tiga pagi, dari kamar kosong terdengar suara helm dibanting. Dan itu selalu terjadi saat suaminya tidak di rumah."
+    }
+  ]
+}
