@@ -1,0 +1,69 @@
+{
+  "episode_id": "aispo-ep04",
+  "title": "AISPO — Papa yang Bukan Papa",
+  "format": "vertical_9:16",
+  "visual_style": "cinematic photorealistic 3D horror reconstruction",
+  "reference_assets": [
+    "assets/peta-sunyi/aispo/characters/vira-reference.png.png",
+    "assets/peta-sunyi/aispo/characters/fara-reference.png.png",
+    "assets/peta-sunyi/aispo/environment/house-reference.png.png"
+  ],
+  "notes": [
+    "Pertahankan karakter Vira, Fara, Papa, Londo Ireng, dan Nenek sesuai panduan seri AISPO.",
+    "Gunakan Fara sebagai balita sekitar dua tahun pada scene yang menampilkan interaksi dengan sosok Papa.",
+    "Generator FLUX Schnell tidak memakai file referensi sebagai image conditioning; konsistensi wajah tidak dapat dijamin identik.",
+    "Visual adalah rekonstruksi AI dari kesaksian podcast RJL 5, bukan dokumentasi asli.",
+    "Tidak ada gore atau wajah anak asli; semua visual tanpa teks dan watermark."
+  ],
+  "assets": [
+    {
+      "id": "01A",
+      "scene": 1,
+      "title": "Dua sosok ibu mertua",
+      "file": "assets/01A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban village house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. Split composition showing the same elderly Indonesian woman in two places: one calmly performing ablution at a small neighborhood mushola, the identical figure standing motionless in a shadowy garage, both visible in one cinematic frame, eerie stillness, no horror exaggeration."
+    },
+    {
+      "id": "02A",
+      "scene": 2,
+      "title": "Londo Ireng meniru manusia",
+      "file": "assets/02A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban village house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. View through a modest Indonesian kitchen window at night, a woman in a simple home dress frying eggs at the stove, her reflection subtly wrong and a towering black hairy silhouette with faint red eyes behind her mimicking her posture, restrained supernatural horror."
+    },
+    {
+      "id": "03A",
+      "scene": 3,
+      "title": "Fara menyapa sosok Papa",
+      "file": "assets/03A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban village house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. A fictional Indonesian toddler girl about two years old, short bob hair, pastel pajamas, giggling and reaching toward a tall Indonesian man in his thirties wearing a plain work shirt, standing in a dim doorway, face mostly hidden in shadow, warm but subtly unsettling smile, safe non-threatening composition."
+    },
+    {
+      "id": "04A",
+      "scene": 4,
+      "title": "Wajah Papa berubah",
+      "file": "assets/04A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban village house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. The same tall man in a plain work shirt in a dark doorway, his familiar face caught mid-transformation into a towering black folkloric shadow with curved horns and fangs, frightened fictional toddler stepping back toward her mother, non-graphic, no gore, cinematic supernatural reveal."
+    },
+    {
+      "id": "05A",
+      "scene": 5,
+      "title": "Papa di dapur dan kamar",
+      "file": "assets/05A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban village house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. Two-part cinematic composition in the same Indonesian house: foreground a young Indonesian mother Vira in a batik-print home dress stirring noodles in a kitchen, background through a dark bedroom doorway the silhouette of a man resembling Papa standing in the empty room while the toddler calls toward him, uncanny duplicated presence."
+    },
+    {
+      "id": "06A",
+      "scene": 6,
+      "title": "Nenek di bawah tangga",
+      "file": "assets/06A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban village house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. Under a dark kitchen staircase in an Indonesian family home, a hunched elderly witch-like figure in a tattered dark kebaya, long grey hair hiding her face, holding a wooden cane, slowly turning toward camera, a narrow dead-end alley fading into darkness visible beyond the doorway, no gore."
+    },
+    {
+      "id": "07A",
+      "scene": 7,
+      "title": "Napas di kamar belakang garasi",
+      "file": "assets/07A.jpg",
+      "prompt": "Cinematic photorealistic 3D horror reconstruction, vertical 9:16, desaturated teal and grey palette, subtle heavy film grain, low-key lighting, deep natural shadows, realistic Indonesian suburban village house in Semarang, tropical night, grounded found-footage atmosphere, no text, no watermark. At 3 AM in a modest Indonesian house, a frightened adult Indonesian woman sitting upright on a bed, listening toward a dark corridor, a single lamp glowing in a small back room near the garage, deep shadows and subtle suggestion of a hunched silhouette just outside the light, cinematic cliffhanger, no text."
+    }
+  ]
+}
