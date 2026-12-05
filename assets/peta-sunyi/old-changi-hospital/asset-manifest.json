@@ -1,0 +1,35 @@
+{
+  "episode_id": "old-changi-hospital",
+  "format": "youtube_shorts",
+  "aspect_ratio": "9:16",
+  "visual_style": "cinematic_photorealistic_horror",
+  "global_rules": [
+    "Photorealistic cinematic horror reconstruction, vertical 9:16 composition.",
+    "Old institutional hospital architecture in Singapore, humid tropical atmosphere, aged concrete, peeling paint, stained walls, rusted fixtures.",
+    "Cold desaturated green-blue grade, realistic practical lighting, deep but readable shadows, subtle film grain.",
+    "No pencil, sketch, charcoal, anime, illustration, glossy fantasy CGI, gore, text, watermark, logo, or explicit ghost close-up.",
+    "AI reconstruction only; do not imply these are archival photographs or evidence."
+  ],
+  "assets": [
+    {
+      "id": "01A",
+      "role": "opening_corridor",
+      "prompt": "Vertical 9:16 photorealistic cinematic horror film still inside an abandoned Southeast Asian hospital corridor inspired by Old Changi Hospital, Singapore. Long narrow corridor with peeling pale green paint, stained concrete ceiling, old fluorescent tubes with one faintly flickering, wet reflective floor, open ward doorways, a small stainless hospital utility trolley far down the corridor. Camera at human eye level, strong vanishing point, oppressive negative space, cold desaturated green-blue color grade, realistic textures, subtle film grain, dim but legible practical lighting, no people, no ghosts, no text, no watermark."
+    },
+    {
+      "id": "02A",
+      "role": "abandoned_hospital_exterior",
+      "prompt": "Vertical 9:16 photorealistic cinematic establishing shot of an abandoned colonial-era hospital building in tropical Singapore, inspired by Old Changi Hospital. Weathered multi-storey concrete facade, dark empty windows, peeling paint, overgrown tropical vegetation, damp ground after rain, cloudy night sky, faint moonlight, realistic architectural proportions, eerie but believable atmosphere, cold desaturated green-blue grade, readable details, no fantasy ruins, no people, no ghosts, no signage text, no watermark."
+    },
+    {
+      "id": "03A",
+      "role": "empty_ward",
+      "prompt": "Vertical 9:16 photorealistic cinematic horror reconstruction of an abandoned hospital ward inspired by Old Changi Hospital, Singapore. Several old metal patient beds with thin dusty mattresses, rusted bedside trolley, torn privacy curtain, stained peeling walls, cracked window with tropical foliage outside, a single weak fluorescent light, deep shadows but clearly readable details, cold green-blue color grade, realistic documentary-like photography, subtle film grain, no patients, no ghosts, no blood, no text, no watermark."
+    },
+    {
+      "id": "04A",
+      "role": "emf_investigation_reconstruction",
+      "prompt": "Vertical 9:16 photorealistic cinematic close-up reconstruction of a paranormal investigator's hand holding a generic handheld EMF meter in a dark abandoned hospital guard-post area inspired by Old Changi Hospital, Singapore. A few indicator LEDs glow on the meter, shallow depth of field, decayed concrete wall and dark doorway blurred behind it, flashlight spill, realistic hand and device, restrained suspense, cold green-blue color grade, no readable brand names, no text, no watermark. This is a staged AI reconstruction, not documentary evidence."
+    }
+  ]
+}
