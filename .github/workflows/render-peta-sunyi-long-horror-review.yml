@@ -1,9 +1,6 @@
 name: Render Peta Sunyi long horror review
 
 on:
-  workflow_run:
-    workflows: ["Generate Peta Sunyi long-form horror assets"]
-    types: [completed]
   workflow_dispatch:
     inputs:
       episode_id:
@@ -20,7 +17,6 @@ permissions:
 
 jobs:
   render:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
