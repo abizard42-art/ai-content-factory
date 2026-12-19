@@ -1,0 +1,57 @@
+name: Peta Sunyi - HyperFrames pilot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: peta-sunyi-hyperframes-pilot
+  cancel-in-progress: false
+
+jobs:
+  hyperframes-smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22.19.0"
+
+      - name: Install FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          ffmpeg -version
+          ffprobe -version
+
+      - name: Scaffold isolated HyperFrames composition
+        run: |
+          npx --yes hyperframes@0.10.50 init ./work/peta-sunyi-hyperframes --skip-skills --resolution portrait --non-interactive
+
+      - name: Check HyperFrames composition
+        run: |
+          npx --yes hyperframes@0.10.50 lint ./work/peta-sunyi-hyperframes
+
+      - name: Render pilot MP4
+        run: |
+          mkdir -p output
+          npx --yes hyperframes@0.10.50 render ./work/peta-sunyi-hyperframes -o ./output/peta-sunyi-hyperframes-pilot.mp4
+
+      - name: Verify MP4 output
+        run: |
+          test -s output/peta-sunyi-hyperframes-pilot.mp4
+          ffprobe -v error -show_entries format=duration:stream=width,height,codec_name -of json output/peta-sunyi-hyperframes-pilot.mp4
+
+      - name: Upload pilot video
+        uses: actions/upload-artifact@v4
+        with:
+          name: peta-sunyi-hyperframes-pilot
+          path: output/peta-sunyi-hyperframes-pilot.mp4
+          if-no-files-found: error
+          retention-days: 7
