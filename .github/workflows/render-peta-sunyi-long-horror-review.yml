@@ -13,6 +13,7 @@ on:
         options:
           - long-horror-lembang-camping
           - taman-festival-bali-ep03
+          - long-horror-ordo-kelam
 
 permissions:
   contents: read

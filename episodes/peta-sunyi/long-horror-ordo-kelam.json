@@ -1,0 +1,134 @@
+{
+  "episode_id": "long-horror-ordo-kelam",
+  "title": "Pintunya Tidak Pernah Dikunci",
+  "source_status": "fiction_original",
+  "source_note": "Fiksi orisinal. Kelompok 'Ordo Kelam', tokoh, dan lokasi (sengaja tidak disebut) adalah karangan. Mekanisme manipulasi yang digambarkan berdasarkan pola yang terdokumentasi, belum diverifikasi ke sumber primer.",
+  "fiction": true,
+  "dramatic_reconstruction": false,
+  "visual_style": "cinematic_dark",
+  "speaker_voices": {
+    "NARATOR": "id-ID-ArdiNeural",
+    "SARI": "id-ID-GadisNeural",
+    "PENATA": "id-ID-ArdiNeural"
+  },
+  "scenes": [
+    {
+      "shot": "01A",
+      "title": "PINTU",
+      "speaker": "NARATOR",
+      "text": "Pintu rumah itu tidak pernah dikunci. Cerita ini fiksi. Kelompok, tempat, dan tokohnya karangan, dan lokasinya sengaja tidak disebut. Yang nyata hanya cara kerjanya. Bayangkan kamu berdiri di depan pintu itu, dengan ransel hijau lusuh di punggung dan jaket abu yang sudah dua hari tidak kamu ganti. Tidak ada gembok, tidak ada penjaga, tidak ada yang menyuruhmu masuk. Ingat satu kalimat dari orang yang mengundangmu. Kamu akan mengulanginya sampai akhir.",
+      "delivery": "natural"
+    },
+    {
+      "shot": "02A",
+      "title": "UNDANGAN",
+      "speaker": "NARATOR",
+      "text": "Tiga bulan setelah ibumu meninggal, rumahmu terlalu rapi. Piring tidak lagi menumpuk, telepon tidak lagi berbunyi. Malam-malam kamu habiskan di sebuah forum online, membaca orang-orang asing yang juga kehilangan sesuatu. Ada satu akun yang selalu membalas pesanmu, bukan dengan nasihat, tapi dengan pertanyaan yang tepat. Namanya Sari. Setelah dua minggu, ia mengajakmu bertemu, di sebuah warung kopi pinggir jalan, sore hari, dengan lampu yang masih menyala kuning.",
+      "delivery": "reflective"
+    },
+    {
+      "shot": "02B",
+      "title": "WARUNG KOPI",
+      "speaker": "SARI",
+      "text": "Aku senang akhirnya kamu datang. Aku nggak akan minta kamu cerita apa-apa. Kamu nggak harus kuat sendirian. Ada tempat di mana orang tidak saling menghakimi. Kami cuma duduk, makan, dan saling menjaga. Kalau kamu nggak nyaman, kamu boleh pulang kapan saja.",
+      "delivery": "paced"
+    },
+    {
+      "shot": "03A",
+      "title": "LERENG",
+      "speaker": "NARATOR",
+      "text": "Rumah itu berdiri di lereng, setelah jalan aspal berubah menjadi kerikil. Bangunan kolonial dengan cat mengelupas, jendela tinggi, dan kabut yang turun lebih cepat dari perkiraanmu. Di dalam, lampu tungsten memberi semuanya warna madu. Hangat. Terlalu hangat untuk rumah sebesar itu. Orang-orang menyambutmu dengan nama depanmu, padahal kamu belum pernah menyebutkannya.",
+      "delivery": "paced"
+    },
+    {
+      "shot": "03B",
+      "title": "BAKI",
+      "speaker": "NARATOR",
+      "text": "Seseorang menawarkan sebuah baki. Katanya, supaya kamu bisa benar-benar hadir. Ponselmu masuk ke sana, di samping puluhan ponsel lain. Kamu mencari jam di dinding, tapi tidak ada satu pun. Tidak ada yang melarangmu bertanya jam berapa. Hanya saja, tidak ada yang pernah menjawab dengan angka. Dalam beberapa jam, kamu mulai mendengar kata-kata baru. Pikiran yang gelisah disebut bising. Orang yang meragu disebut sisa. Siapa pun yang mulai bertanya sedang mencari celah. Kata-kata itu terdengar sepele. Tapi setiap kali kamu memakainya, kamu makin sulit memikirkan hal yang sama dengan kata lain.",
+      "delivery": "paced"
+    },
+    {
+      "shot": "04A",
+      "title": "LINGKARAN",
+      "speaker": "NARATOR",
+      "text": "Malam itu kamu duduk di lingkaran kursi. Seorang pria sekitar lima puluh lima tahun duduk di ujung, memakai kemeja linen gelap dan kacamata kawat. Orang-orang memanggilnya Penata. Ia tidak berjubah, tidak berteriak. Ia berbicara seperti guru yang sabar. Satu per satu, orang mengaku. Dosa kecil, penyesalan lama. Lalu tiba giliranmu, dan kamu menyebut satu hal yang tidak pernah kamu ceritakan pada siapa pun: malam terakhir ibumu, dan telepon yang tidak kamu angkat.",
+      "delivery": "suspense"
+    },
+    {
+      "shot": "04A",
+      "title": "PENATA",
+      "speaker": "PENATA",
+      "text": "Itu bukan rasa bersalah. Itu utang. Dan utang yang tidak dibayar akan terus memanggilmu. Kami hanya ingin membantumu melunasinya.",
+      "delivery": "reflective",
+      "tts_pitch": "-6Hz",
+      "tts_rate": "-8%"
+    },
+    {
+      "shot": "05A",
+      "title": "PEMBALIKAN",
+      "speaker": "NARATOR",
+      "text": "Ritual itu mereka sebut Pembalikan. Lebih mirip teater daripada pemujaan: lilin, kain hitam, kata-kata yang dibaca bergantian. Kamu sudah tiga puluh satu jam tidak tidur, dan kamu tidak yakin kapan itu dimulai. Seseorang meminta syal ibumu, yang selama ini kamu simpan di ransel. Kamu diminta meletakkannya di atas bara. Kamu menangis. Anehnya, setelah api itu padam, dadamu terasa ringan. Lega yang belum pernah kamu rasakan sejak pemakaman. Di situlah jebakannya: kelegaan itu sekarang punya alamat. Kamu mulai percaya hanya tempat ini yang bisa memberikannya.",
+      "delivery": "suspense"
+    },
+    {
+      "shot": "06A",
+      "title": "MAP",
+      "speaker": "NARATOR",
+      "text": "Keesokan harinya, kamu mencari kamar mandi dan salah membuka sebuah ruangan kecil. Di atas meja ada map cokelat. Di sampulnya tertulis namamu. Isinya foto-fotomu di halte, di depan rumahmu, di warung kopi itu. Tanggalnya sebelas hari sebelum kamu pertama kali bertemu Sari. Kamu menutup map itu dengan tangan gemetar. Di pintu, Sari berdiri. Wajahnya bukan wajah orang yang marah. Wajahnya wajah orang yang ketakutan.",
+      "delivery": "suspense"
+    },
+    {
+      "shot": "06A",
+      "title": "BISIKAN",
+      "speaker": "SARI",
+      "text": "Tutup mapnya. Jangan bilang kamu melihatnya. Mereka tidak akan menahanmu. Mereka cuma akan kecewa.",
+      "delivery": "urgent"
+    },
+    {
+      "shot": "07A",
+      "title": "KERTAS",
+      "speaker": "NARATOR",
+      "text": "Sore itu, Penata mengundangmu menulis. Bukan pengakuan lisan, melainkan tertulis: rahasia yang paling kamu jaga, ditulis tangan di atas kertas, sebagai bukti percaya. Tidak ada ancaman. Penata bahkan berkata kertas itu boleh kamu bakar kapan pun kamu mau. Kamu menulis. Tentang telepon itu, tentang utang yang kamu simpan, tentang hal-hal yang membuatmu malu. Begitu kertas itu berpindah tangan, ada sesuatu yang berubah di dalam dirimu, dan kamu belum bisa menamainya. Kamu tidak lagi punya rahasia. Dan mereka punya semuanya.",
+      "delivery": "reflective"
+    },
+    {
+      "shot": "08A",
+      "title": "PINTU TERBUKA",
+      "speaker": "NARATOR",
+      "text": "Pagi berikutnya kamu mengambil ranselmu. Pintu depan terbuka lebar. Kabut masuk sedikit demi sedikit ke ruang tamu. Tidak ada yang berdiri di sana. Tidak ada yang berkata jangan. Kamu berdiri di ambang, dengan jalan kerikil di depanmu. Penata muncul dari belakang, tidak terburu-buru, memegang secarik kertas. Ia membaca satu kalimat dari pengakuanmu, dengan tenang.",
+      "delivery": "suspense",
+      "dramatic_pause_after": [
+        "dengan tenang."
+      ]
+    },
+    {
+      "shot": "08A",
+      "title": "SATU KALIMAT",
+      "speaker": "PENATA",
+      "text": "Aku tidak mengangkat teleponnya, karena aku capek. Pergilah, kalau kamu mau. Kami tidak akan menghentikanmu.",
+      "delivery": "reflective",
+      "tts_pitch": "-6Hz",
+      "tts_rate": "-8%",
+      "dramatic_pause_after": [
+        "Pergilah,"
+      ]
+    },
+    {
+      "shot": "09A",
+      "title": "PESAN",
+      "speaker": "NARATOR",
+      "text": "Tiga minggu kemudian, kamu duduk di kamarmu sendiri, ponselmu sudah kembali. Sahabatmu, yang tidak kamu hubungi sejak pemakaman, mengirim pesan: kamu baik-baik saja? Kamu mulai mengetik. Kamu bilang ia terlalu bising. Kamu bilang kamu tidak ingin ia menjadi sisa. Kamu menulis dengan suara lembut, hampir persis seperti suara Sari: kamu nggak harus kuat sendirian. Datang saja, aku tidak akan menanyakan apa-apa. Kursor berkedip di atas tombol kirim. Dan untuk pertama kalinya, kamu tidak yakin siapa yang sedang mengetik.",
+      "delivery": "reflective",
+      "dramatic_pause_after": [
+        "Kursor berkedip di atas tombol kirim."
+      ]
+    },
+    {
+      "shot": "10A",
+      "title": "CATATAN",
+      "speaker": "NARATOR",
+      "text": "Cerita ini fiksi. Ordo Kelam tidak ada, dan estetika Satanis hanya dipakai sebagai kostum. Satanisme yang sesungguhnya bukan penyebab pola ini, dan penganutnya tidak otomatis melakukan hal serupa. Yang nyata adalah mekanismenya: kehangatan yang diberikan terlalu cepat, bahasa khusus yang mempersempit cara berpikir, pengakuan yang diubah menjadi utang, dan rahasia yang diminta sebagai jaminan supaya kamu sulit pergi. Pola ini pernah dipakai kelompok dengan ideologi apa pun, di banyak negara. Kalau kamu atau orang dekatmu mulai kehilangan ponsel, jam, atau teman lama setelah bergabung dengan suatu kelompok, berhentilah sejenak dan bicaralah dengan orang yang kamu percaya. Psikolog atau konselor juga bisa membantu. Kehilangan seseorang membuat kita mudah dijangkau. Itu bukan kelemahan, itu manusiawi. Carilah orang yang tidak meminta apa pun darimu sebagai gantinya.",
+      "delivery": "natural"
+    }
+  ]
+}

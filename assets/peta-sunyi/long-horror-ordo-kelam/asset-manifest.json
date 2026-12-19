@@ -1,0 +1,82 @@
+{
+  "channel": "Peta Sunyi",
+  "episode_id": "long-horror-ordo-kelam",
+  "format": "16:9",
+  "provider": "Cloudflare Workers AI",
+  "model": "@cf/black-forest-labs/flux-1-schnell",
+  "policy": "Semua visual adalah ilustrasi AI untuk cerita FIKSI, bukan foto dokumenter atau bukti kejadian. Wajah tidak ditampilkan. Tanpa teks, gore, atau simbol okultisme mencolok. Lokasi tidak disebut dan tidak menyerupai tempat tertentu.",
+  "assets": [
+    {
+      "id": "01A",
+      "scene": 1,
+      "label_required": true,
+      "prompt": "Wide shot of a tall colonial villa on a foggy mountain slope at dusk, front door slightly ajar with warm tungsten light spilling out, a small figure seen from behind in the foreground with a worn green backpack and grey jacket, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "02A",
+      "scene": 2,
+      "label_required": true,
+      "prompt": "Interior of a too-tidy small bedroom at night, a laptop glowing blue-white on a desk with an unreadable blurred screen, a folded grey knitted scarf on a chair, a person seen only from behind in a grey jacket, empty silence, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "02B",
+      "scene": 3,
+      "label_required": true,
+      "prompt": "Roadside coffee stall at golden dusk with warm yellow bulbs, two cups on a wooden table, a short-haired woman in a grey cardigan seen from behind and slightly out of focus, point-of-view from across the table, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "03A",
+      "scene": 4,
+      "label_required": true,
+      "prompt": "Gravel road climbing a misty hillside toward a colonial villa at blue hour, pale fog between pine trees, one warm lit window in the distance, a person seen from behind with a worn green backpack, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "03B",
+      "scene": 5,
+      "label_required": true,
+      "prompt": "Dim colonial hall, a wooden tray holding dozens of smartphones on a table, a bare wall behind it with a pale rectangle where a clock used to hang, warm tungsten light, no people faces visible, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "04A",
+      "scene": 6,
+      "label_required": true,
+      "prompt": "Large colonial living room at night, a circle of wooden chairs, people seated with faces turned away or in shadow, a man around fifty-five in a dark linen shirt and wire-rim glasses at the far end half in shadow, warm tungsten lamps, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "05A",
+      "scene": 7,
+      "label_required": true,
+      "prompt": "Low angle on a shallow metal bowl of glowing embers on a wooden floor, a grey knitted scarf lying beside it, black cloth and candles, hands only entering the frame, thin smoke in the dark, exhausted atmosphere, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "06A",
+      "scene": 8,
+      "label_required": true,
+      "prompt": "Cramped storage room lit by a single bare bulb, a brown folder on a metal desk with an illegible handwritten scribble on its cover, printed photographs of a bus stop and a house fanned out beside it, claustrophobic framing, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "07A",
+      "scene": 9,
+      "label_required": true,
+      "prompt": "Dim room with one lamp, a hand writing on lined paper at a wooden table, at the edges of the frame many silent people seated in silhouette all facing the same direction, heavy shadow, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "08A",
+      "scene": 10,
+      "label_required": true,
+      "prompt": "Symmetrical wide shot of an open front door at dawn, fog drifting into a wooden hallway, gravel road outside, a lone man in dark clothes standing far behind holding a sheet of paper, nobody blocking the way, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "09A",
+      "scene": 11,
+      "label_required": true,
+      "prompt": "Dark bedroom, a smartphone on a bed with an abstract glowing screen and no legible text, a hand hovering over it, a person seen only as a shoulder and arm in a grey jacket, cold light on the sheets, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    },
+    {
+      "id": "10A",
+      "scene": 12,
+      "label_required": true,
+      "prompt": "Pale quiet morning on the same gravel road, mist lifting, an open gate and an empty wooden bench, natural soft daylight, calm and still, a sense of release, hyper-realistic cinematic photograph, 35mm lens, shallow depth of field, desaturated muted color grade, low-key practical lighting, volumetric fog, fine film grain, quiet unsettling mood, faces not visible, wide 16:9 composition, no text, no watermark, no gore, no occult symbols."
+    }
+  ]
+}
